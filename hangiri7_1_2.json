@@ -1,6 +1,6 @@
 {
   "event": "hangiri7",
-  "generatedAt": "2026-11-16T13:41:00.279183+00:00",
+  "generatedAt": "2026-11-30T13:08:05.296531+00:00",
   "rounds": [
     {
       "round": 1,
@@ -10529,12 +10529,830 @@
           ]
         }
       ]
+    },
+    {
+      "round": 4,
+      "matchId": "3ebdc7a9-5b1b-41aa-94dd-05734aa2ed62",
+      "name": "4回戦",
+      "adminMessage": "1グループ12人、上位6人が勝ち抜け",
+      "source": "https://oogiri-mi.com/hangiri7/match/3ebdc7a9-5b1b-41aa-94dd-05734aa2ed62",
+      "groups": [
+        {
+          "id": "78cc3611-fcc1-4004-916a-f8bc9f17575c",
+          "group": "グループA",
+          "displayOrder": 1,
+          "prompt": "極悪マッドサイエンティスト エピソード0",
+          "promptType": "text",
+          "imageUrl": "",
+          "provider": "",
+          "submissions": 12,
+          "voters": 124,
+          "advancementCount": 6,
+          "source": "https://oogiri-mi.com/hangiri7/theme/78cc3611-fcc1-4004-916a-f8bc9f17575c",
+          "answers": [
+            {
+              "position": 1,
+              "rank": 1,
+              "postId": "2cff0c48-05a8-4e47-83ae-6a025bd13499",
+              "author": "シルバータント",
+              "answer": "自分のことを噛んだアリを机に固定してる",
+              "blanks": [
+                null,
+                null,
+                null
+              ],
+              "totalScore": 137,
+              "voteRate": 1.1,
+              "voteBreakdown": {
+                "2": 39,
+                "3": 13,
+                "4": 5
+              },
+              "isSelf": false,
+              "passed": true,
+              "selfVote": 2
+            },
+            {
+              "position": 2,
+              "rank": 2,
+              "postId": "5a49527d-a81a-43a5-9917-758388fb01c4",
+              "author": "じゃん",
+              "answer": "バケツを買い替える会議で少数派になった",
+              "blanks": [
+                null,
+                null,
+                null
+              ],
+              "totalScore": 131,
+              "voteRate": 1.06,
+              "voteBreakdown": {
+                "2": 35,
+                "3": 19,
+                "4": 1
+              },
+              "isSelf": false,
+              "passed": true,
+              "selfVote": 0
+            },
+            {
+              "position": 3,
+              "rank": 3,
+              "postId": "e4eb1ef8-c542-4c5e-83ff-0a00a2059e6a",
+              "author": "ピンクマン",
+              "answer": "手でオールバックにして本当の自分と言ってる",
+              "blanks": [
+                null,
+                null,
+                null
+              ],
+              "totalScore": 127,
+              "voteRate": 1.02,
+              "voteBreakdown": {
+                "2": 35,
+                "3": 15,
+                "4": 3
+              },
+              "isSelf": false,
+              "passed": true,
+              "selfVote": 2
+            },
+            {
+              "position": 4,
+              "rank": 4,
+              "postId": "986baf7f-18e0-4214-836f-c259da51041a",
+              "author": "723",
+              "answer": "すかさず豆知識を言う奴として結婚式に呼ばれてた",
+              "blanks": [
+                null,
+                null,
+                null
+              ],
+              "totalScore": 116,
+              "voteRate": 0.94,
+              "voteBreakdown": {
+                "2": 33,
+                "3": 14,
+                "4": 2
+              },
+              "isSelf": false,
+              "passed": true,
+              "selfVote": 0
+            },
+            {
+              "position": 5,
+              "rank": 5,
+              "postId": "3a30ae30-f166-46a8-8452-387268c7a6a0",
+              "author": "とも",
+              "answer": "サソリを封筒に入れて別館に移動してる",
+              "blanks": [
+                null,
+                null,
+                null
+              ],
+              "totalScore": 108,
+              "voteRate": 0.87,
+              "voteBreakdown": {
+                "2": 29,
+                "3": 14,
+                "4": 2
+              },
+              "isSelf": false,
+              "passed": true,
+              "selfVote": 0
+            },
+            {
+              "position": 6,
+              "rank": 6,
+              "postId": "094e9f52-14f3-464c-9c94-a295f1756361",
+              "author": "サカキ",
+              "answer": "俺がいない時にも倒れるんかと竹馬を捨てた",
+              "blanks": [
+                null,
+                null,
+                null
+              ],
+              "totalScore": 105,
+              "voteRate": 0.85,
+              "voteBreakdown": {
+                "2": 33,
+                "3": 9,
+                "4": 3
+              },
+              "isSelf": false,
+              "passed": true,
+              "selfVote": 3
+            },
+            {
+              "position": 7,
+              "rank": 7,
+              "postId": "9b9700b6-a246-43cf-bf60-89a1413b516e",
+              "author": "安藤龍",
+              "answer": "初めて立ったとき、給食着を着ていた",
+              "blanks": [
+                null,
+                null,
+                null
+              ],
+              "totalScore": 92,
+              "voteRate": 0.74,
+              "voteBreakdown": {
+                "2": 24,
+                "3": 12,
+                "4": 2
+              },
+              "isSelf": false,
+              "passed": false,
+              "selfVote": 0
+            },
+            {
+              "position": 8,
+              "rank": 8,
+              "postId": "af221464-2747-4768-af25-9fd0c5719e47",
+              "author": "ばたんきゅー",
+              "answer": "王様のカエルをマッサージするのに机を使われた",
+              "blanks": [
+                null,
+                null,
+                null
+              ],
+              "totalScore": 83,
+              "voteRate": 0.67,
+              "voteBreakdown": {
+                "2": 23,
+                "3": 11,
+                "4": 1
+              },
+              "isSelf": false,
+              "passed": false,
+              "selfVote": 0
+            },
+            {
+              "position": 9,
+              "rank": 9,
+              "postId": "8ba9b208-ee00-40ca-bf68-d9720b084853",
+              "author": "は？",
+              "answer": "テントを池に浮かべて涙が止まらなくなる",
+              "blanks": [
+                null,
+                null,
+                null
+              ],
+              "totalScore": 75,
+              "voteRate": 0.6,
+              "voteBreakdown": {
+                "2": 22,
+                "3": 9,
+                "4": 1
+              },
+              "isSelf": false,
+              "passed": false,
+              "selfVote": 0
+            },
+            {
+              "position": 10,
+              "rank": 10,
+              "postId": "f1dd7121-fcb8-4548-8782-e8807b540218",
+              "author": "ここから",
+              "answer": "縄跳びしてる人を注意したら車をくれた",
+              "blanks": [
+                null,
+                null,
+                null
+              ],
+              "totalScore": 74,
+              "voteRate": 0.6,
+              "voteBreakdown": {
+                "2": 25,
+                "3": 8
+              },
+              "isSelf": false,
+              "passed": false,
+              "selfVote": 0
+            },
+            {
+              "position": 11,
+              "rank": 11,
+              "postId": "28819527-4d76-444e-88f2-ca22e087802c",
+              "author": "灰色こたつ",
+              "answer": "私の恩師は決まって声を出して笑う人だった",
+              "blanks": [
+                null,
+                null,
+                null
+              ],
+              "totalScore": 60,
+              "voteRate": 0.48,
+              "voteBreakdown": {
+                "2": 20,
+                "3": 4,
+                "4": 2
+              },
+              "isSelf": false,
+              "passed": false,
+              "selfVote": 2
+            },
+            {
+              "position": 12,
+              "rank": 12,
+              "postId": "7b51422f-01d0-4aad-8b51-5ee4a8902c61",
+              "author": "ランダム",
+              "answer": "手繋いでる2人がフラスコに写った後、中身が拳になって追いかける",
+              "blanks": [
+                null,
+                null,
+                null
+              ],
+              "totalScore": 23,
+              "voteRate": 0.19,
+              "voteBreakdown": {
+                "2": 7,
+                "3": 3
+              },
+              "isSelf": false,
+              "passed": false,
+              "selfVote": 0
+            }
+          ]
+        },
+        {
+          "id": "0b939527-5c83-47b6-b1db-7c7563de7fe6",
+          "group": "グループB",
+          "displayOrder": 2,
+          "prompt": "海外のオーディション番組に出場してみて、「ここは自分の住む世界ではないな」と思った理由",
+          "promptType": "text",
+          "imageUrl": "",
+          "provider": "",
+          "submissions": 12,
+          "voters": 121,
+          "advancementCount": 6,
+          "source": "https://oogiri-mi.com/hangiri7/theme/0b939527-5c83-47b6-b1db-7c7563de7fe6",
+          "answers": [
+            {
+              "position": 1,
+              "rank": 1,
+              "postId": "7f89bc94-bc49-4950-aec3-10c924bceb0b",
+              "author": "無敵税",
+              "answer": "治るんならダメだ、と松葉杖を蹴られた",
+              "blanks": [
+                null,
+                null,
+                null
+              ],
+              "totalScore": 132,
+              "voteRate": 1.09,
+              "voteBreakdown": {
+                "2": 39,
+                "3": 14,
+                "4": 3
+              },
+              "isSelf": false,
+              "passed": true,
+              "selfVote": 0
+            },
+            {
+              "position": 2,
+              "rank": 2,
+              "postId": "717cd1e7-bab9-4e14-96a9-118950ddddbc",
+              "author": "寝坊",
+              "answer": "同じ服を二枚着てると分かって会場が揺れる",
+              "blanks": [
+                null,
+                null,
+                null
+              ],
+              "totalScore": 129,
+              "voteRate": 1.07,
+              "voteBreakdown": {
+                "2": 42,
+                "3": 11,
+                "4": 3
+              },
+              "isSelf": false,
+              "passed": true,
+              "selfVote": 0
+            },
+            {
+              "position": 3,
+              "rank": 3,
+              "postId": "675861b1-a553-4dfc-a9d7-e1ad28e9ef56",
+              "author": "bmo",
+              "answer": "よく頑張ったねと匂いが付いてる雪を渡された",
+              "blanks": [
+                null,
+                null,
+                null
+              ],
+              "totalScore": 111,
+              "voteRate": 0.92,
+              "voteBreakdown": {
+                "2": 35,
+                "3": 11,
+                "4": 2
+              },
+              "isSelf": false,
+              "passed": true,
+              "selfVote": 2
+            },
+            {
+              "position": 4,
+              "rank": 3,
+              "postId": "c6291089-2709-4ecf-a3a4-0049c92927cc",
+              "author": "煮込みVUITTON",
+              "answer": "残念なのはお前や、と誰も居ない自宅を映された",
+              "blanks": [
+                null,
+                null,
+                null
+              ],
+              "totalScore": 111,
+              "voteRate": 0.92,
+              "voteBreakdown": {
+                "2": 27,
+                "3": 15,
+                "4": 3
+              },
+              "isSelf": false,
+              "passed": true,
+              "selfVote": 0
+            },
+            {
+              "position": 5,
+              "rank": 5,
+              "postId": "db735b2c-2288-43a1-b088-35cd48fb47f7",
+              "author": "だだり",
+              "answer": "子犬みたいな効果音を誰でも鳴らせる",
+              "blanks": [
+                null,
+                null,
+                null
+              ],
+              "totalScore": 106,
+              "voteRate": 0.88,
+              "voteBreakdown": {
+                "2": 31,
+                "3": 12,
+                "4": 2
+              },
+              "isSelf": false,
+              "passed": true,
+              "selfVote": 2
+            },
+            {
+              "position": 6,
+              "rank": 6,
+              "postId": "954fea47-0efb-4f8b-a38c-f6cd33bde1ea",
+              "author": "神谷テクニカ",
+              "answer": "ダンスで船を表現したら、もっと良い服を着なさいと言われた",
+              "blanks": [
+                null,
+                null,
+                null
+              ],
+              "totalScore": 95,
+              "voteRate": 0.79,
+              "voteBreakdown": {
+                "2": 24,
+                "3": 9,
+                "4": 5
+              },
+              "isSelf": false,
+              "passed": true,
+              "selfVote": 0
+            },
+            {
+              "position": 7,
+              "rank": 7,
+              "postId": "f438a293-ca10-48f7-9fb9-80145ed52f90",
+              "author": "へなちょこ",
+              "answer": "消火器に喋りかけてる女が役職を持っていた",
+              "blanks": [
+                null,
+                null,
+                null
+              ],
+              "totalScore": 91,
+              "voteRate": 0.75,
+              "voteBreakdown": {
+                "2": 21,
+                "3": 15,
+                "4": 1
+              },
+              "isSelf": false,
+              "passed": false,
+              "selfVote": 3
+            },
+            {
+              "position": 8,
+              "rank": 8,
+              "postId": "4c2486e8-61f0-48c9-b87b-ad7e3954f7b3",
+              "author": "にこごり",
+              "answer": "「必死な感じが良いね」と言われて持ち時間が10秒になった",
+              "blanks": [
+                null,
+                null,
+                null
+              ],
+              "totalScore": 90,
+              "voteRate": 0.74,
+              "voteBreakdown": {
+                "2": 29,
+                "3": 8,
+                "4": 2
+              },
+              "isSelf": false,
+              "passed": false,
+              "selfVote": 2
+            },
+            {
+              "position": 9,
+              "rank": 9,
+              "postId": "d2c9a8e0-0645-4bf9-8a1b-ab2d9ed98832",
+              "author": "foo",
+              "answer": "デコピンでお湯沸かす人に地元を褒められた",
+              "blanks": [
+                null,
+                null,
+                null
+              ],
+              "totalScore": 80,
+              "voteRate": 0.66,
+              "voteBreakdown": {
+                "2": 24,
+                "3": 8,
+                "4": 2
+              },
+              "isSelf": false,
+              "passed": false,
+              "selfVote": 0
+            },
+            {
+              "position": 10,
+              "rank": 10,
+              "postId": "d40712b8-fe13-4eba-a50b-8f48776c1c28",
+              "author": "あの日のニンニ",
+              "answer": "目の奥に弾はありますかと医師に確認された",
+              "blanks": [
+                null,
+                null,
+                null
+              ],
+              "totalScore": 67,
+              "voteRate": 0.55,
+              "voteBreakdown": {
+                "2": 26,
+                "3": 5
+              },
+              "isSelf": false,
+              "passed": false,
+              "selfVote": 0
+            },
+            {
+              "position": 11,
+              "rank": 11,
+              "postId": "39a574ba-22b7-4e1e-90bc-3ac1b72b2a53",
+              "author": "ウラニワ",
+              "answer": "線に沿って歩いたら可哀想だと小銭を握らされた",
+              "blanks": [
+                null,
+                null,
+                null
+              ],
+              "totalScore": 56,
+              "voteRate": 0.46,
+              "voteBreakdown": {
+                "2": 19,
+                "3": 6
+              },
+              "isSelf": false,
+              "passed": false,
+              "selfVote": 0
+            },
+            {
+              "position": 12,
+              "rank": 12,
+              "postId": "60eacf0d-5fe0-4bf6-babe-9633dbf2f76d",
+              "author": "けつめんぴ",
+              "answer": "飛行中の機長に連絡して水を運んできてもらった\n",
+              "blanks": [
+                null,
+                null,
+                null
+              ],
+              "totalScore": 35,
+              "voteRate": 0.29,
+              "voteBreakdown": {
+                "2": 11,
+                "3": 3,
+                "4": 1
+              },
+              "isSelf": false,
+              "passed": false,
+              "selfVote": 0
+            }
+          ]
+        },
+        {
+          "id": "44f62cd5-8e69-4a3b-9d77-158dd2d374c6",
+          "group": "グループC",
+          "displayOrder": 3,
+          "prompt": "新人の葬儀屋が初日にやらかしたミス",
+          "promptType": "text",
+          "imageUrl": "",
+          "provider": "",
+          "submissions": 11,
+          "voters": 123,
+          "advancementCount": 6,
+          "source": "https://oogiri-mi.com/hangiri7/theme/44f62cd5-8e69-4a3b-9d77-158dd2d374c6",
+          "answers": [
+            {
+              "position": 1,
+              "rank": 1,
+              "postId": "fe40fd92-46ad-4719-9f57-4df1c392d9e4",
+              "author": "ねこねずみ",
+              "answer": "マンホールから出てきた人をそのまま案内した",
+              "blanks": [
+                null,
+                null,
+                null
+              ],
+              "totalScore": 166,
+              "voteRate": 1.35,
+              "voteBreakdown": {
+                "2": 44,
+                "3": 18,
+                "4": 6
+              },
+              "isSelf": false,
+              "passed": true,
+              "selfVote": 3
+            },
+            {
+              "position": 2,
+              "rank": 2,
+              "postId": "012ea806-75a5-447c-b287-bac333681ca2",
+              "author": "優死 とれま",
+              "answer": "凍ってる髪の毛みたいな和菓子を買ってきた",
+              "blanks": [
+                null,
+                null,
+                null
+              ],
+              "totalScore": 161,
+              "voteRate": 1.31,
+              "voteBreakdown": {
+                "2": 42,
+                "3": 19,
+                "4": 5
+              },
+              "isSelf": false,
+              "passed": true,
+              "selfVote": 0
+            },
+            {
+              "position": 3,
+              "rank": 3,
+              "postId": "2d771b08-7bea-489a-bcd8-81678cef19e5",
+              "author": "坂本",
+              "answer": "パイプ椅子を指で押したら粉が止まらなくなった",
+              "blanks": [
+                null,
+                null,
+                null
+              ],
+              "totalScore": 140,
+              "voteRate": 1.14,
+              "voteBreakdown": {
+                "2": 38,
+                "3": 16,
+                "4": 4
+              },
+              "isSelf": false,
+              "passed": true,
+              "selfVote": 0
+            },
+            {
+              "position": 4,
+              "rank": 4,
+              "postId": "7b3bec65-4158-4eb9-801a-2ae3c3faf07d",
+              "author": "ふかし",
+              "answer": "電車で運んだら間に合いますよと言ってしまった",
+              "blanks": [
+                null,
+                null,
+                null
+              ],
+              "totalScore": 114,
+              "voteRate": 0.93,
+              "voteBreakdown": {
+                "2": 28,
+                "3": 14,
+                "4": 4
+              },
+              "isSelf": false,
+              "passed": true,
+              "selfVote": 2
+            },
+            {
+              "position": 5,
+              "rank": 5,
+              "postId": "77b7316e-f1f0-4622-bd8e-1aba19233ce7",
+              "author": "修行修行",
+              "answer": "小さい車に乗ってる子供と突然2人きりになる",
+              "blanks": [
+                null,
+                null,
+                null
+              ],
+              "totalScore": 107,
+              "voteRate": 0.87,
+              "voteBreakdown": {
+                "2": 31,
+                "3": 11,
+                "4": 3
+              },
+              "isSelf": false,
+              "passed": true,
+              "selfVote": 0
+            },
+            {
+              "position": 6,
+              "rank": 6,
+              "postId": "14dda8b1-417b-405a-ae9e-b358abebeb53",
+              "author": "シャンプー剤",
+              "answer": "ホウキを逆さに持ったら金属の部分が外れた",
+              "blanks": [
+                null,
+                null,
+                null
+              ],
+              "totalScore": 101,
+              "voteRate": 0.82,
+              "voteBreakdown": {
+                "2": 37,
+                "3": 9
+              },
+              "isSelf": false,
+              "passed": true,
+              "selfVote": 0
+            },
+            {
+              "position": 7,
+              "rank": 7,
+              "postId": "cff31648-16a7-41d1-b580-18c7805268b0",
+              "author": "らうかった",
+              "answer": "新品ならではの匂いが電球にもあると言ってる",
+              "blanks": [
+                null,
+                null,
+                null
+              ],
+              "totalScore": 80,
+              "voteRate": 0.65,
+              "voteBreakdown": {
+                "2": 26,
+                "3": 8,
+                "4": 1
+              },
+              "isSelf": false,
+              "passed": false,
+              "selfVote": 2
+            },
+            {
+              "position": 8,
+              "rank": 7,
+              "postId": "dea8274b-4582-4da7-9f6b-b2a6bbfc8e74",
+              "author": "尊敬ラーメン屋",
+              "answer": "気付いたら指の動きだけで少年院を再現してた",
+              "blanks": [
+                null,
+                null,
+                null
+              ],
+              "totalScore": 80,
+              "voteRate": 0.65,
+              "voteBreakdown": {
+                "2": 18,
+                "3": 12,
+                "4": 2
+              },
+              "isSelf": false,
+              "passed": false,
+              "selfVote": 0
+            },
+            {
+              "position": 9,
+              "rank": 9,
+              "postId": "fdc7db2e-ab4a-4eb7-8a8e-e1e86f51271c",
+              "author": "しゅにく",
+              "answer": "帽子を被った時に筋肉のスジが見えた",
+              "blanks": [
+                null,
+                null,
+                null
+              ],
+              "totalScore": 70,
+              "voteRate": 0.57,
+              "voteBreakdown": {
+                "2": 23,
+                "3": 8
+              },
+              "isSelf": false,
+              "passed": false,
+              "selfVote": 0
+            },
+            {
+              "position": 10,
+              "rank": 10,
+              "postId": "0509113c-c4e1-4593-95d0-812bc1c80263",
+              "author": "世界",
+              "answer": "関西弁を訂正しようとしてまた関西弁が出た",
+              "blanks": [
+                null,
+                null,
+                null
+              ],
+              "totalScore": 66,
+              "voteRate": 0.54,
+              "voteBreakdown": {
+                "2": 20,
+                "3": 6,
+                "4": 2
+              },
+              "isSelf": false,
+              "passed": false,
+              "selfVote": 0
+            },
+            {
+              "position": 11,
+              "rank": 11,
+              "postId": "0ed0e879-5334-4439-9243-1ad68abaad3d",
+              "author": "ノニバス",
+              "answer": "大きい声を出さないでくださいと注意した",
+              "blanks": [
+                null,
+                null,
+                null
+              ],
+              "totalScore": 39,
+              "voteRate": 0.32,
+              "voteBreakdown": {
+                "2": 12,
+                "3": 1,
+                "4": 3
+              },
+              "isSelf": false,
+              "passed": false,
+              "selfVote": 0
+            }
+          ]
+        }
+      ]
     }
   ],
   "selfVotes": {
     "username": "昼崎",
-    "checkedAt": "2026-11-16T13:41:00.279183+00:00",
-    "checkedAnswers": 463,
+    "checkedAt": "2026-11-30T13:08:05.296531+00:00",
+    "checkedAnswers": 498,
     "source": "public-post-voters",
     "complete": true
   }
