@@ -14,7 +14,7 @@ def get(url):
         return html.fromstring(r.read())
 
 def read(entry):
-    division, source, label, rid = entry
+    division, source, label, rid, week = entry
     p = get(source)
     voters = int(p.xpath('//*[contains(@class,"name-count")]')[-1].text_content().strip().removesuffix('人'))
     prompt = p.xpath('//div[@class="prompt"]')[0]
@@ -50,16 +50,16 @@ def read(entry):
         if a['isSelf']:
             own = dict(rawRank=rank, displayRank=pos, answer=answer)
     assert answers and voters
-    return dict(id=rid, division=division, label=label, week=9, prompt=text,
+    return dict(id=rid, division=division, label=label, week=week+8, seasonWeek=week, prompt=text,
                 source=source, self=own, votes=votes, submissions=len(answers),
                 imageUrl=urljoin(source,images[0]) if images else None,
                 answers=answers, voters=voters)
 
 def main():
-    path=Path('index.html')
-    content=path.read_text()
-    match=re.search(r'const rooms=(.*?);\s*\n',content)
-    rooms=json.loads(match[1])
+    path=Path('tmd-s30.json')
+    rooms=json.loads(path.read_text())
+    week=max((r.get('seasonWeek',r.get('week',9)-8) for r in rooms),default=0)+1
+    first_id=max((r['id'] for r in rooms),default=99)+1
     known={r['source'] for r in rooms}
     entries=[]
     for division in (2,1):
@@ -68,14 +68,16 @@ def main():
         for i,a in enumerate(links):
             source=urljoin(BASE,a.get('href'))
             if source not in known:
-                entries.append((division,source,'S30-1'+chr(65+i)+( '（1部）' if division==1 else '（2部）'),100+len(entries)))
+                entries.append((division,source,f'S30-{week}'+chr(65+i)+( '（1部）' if division==1 else '（2部）'),first_id+len(entries),week))
     with ThreadPoolExecutor(max_workers=6) as pool:
         new=list(pool.map(read,entries))
+    if not new:
+        print('No new published results')
+        return
     assert len(new)==6, len(new)
-    Path('audit_s30_week1.json').write_text(json.dumps(new,ensure_ascii=False,indent=2)+'\n')
+    Path(f'audit_s30_week{week}.json').write_text(json.dumps(new,ensure_ascii=False,indent=2)+'\n')
     rooms.extend(new)
-    content=content[:match.start(1)]+json.dumps(rooms,ensure_ascii=False,separators=(',',':')).replace('<',r'\u003c')+content[match.end(1):]
-    path.write_text(content)
+    path.write_text(json.dumps(rooms,ensure_ascii=False,separators=(',',':'))+'\n')
     print(json.dumps([{'room':r['label'],'answers':r['submissions'],'votes':len(r['votes']),'points':sum(v['points'] for v in r['votes'])} for r in new],ensure_ascii=False))
 
 if __name__=='__main__':
