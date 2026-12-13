@@ -1,0 +1,2912 @@
+[
+  {
+    "id": 112,
+    "division": 2,
+    "label": "S30-3A（2部）",
+    "week": 11,
+    "seasonWeek": 3,
+    "prompt": "知恵の輪は、力○○○ません",
+    "source": "https://oogiri-tmd.net/home/public/topic.php?id=t_362a7570793ad57b",
+    "self": null,
+    "votes": [
+      {
+        "rawRank": 1,
+        "displayRank": 1,
+        "points": 3,
+        "author": "POPOJI",
+        "answer": "知恵の輪は、力のある人を無害に見せる数分間ではありません",
+        "percentile": 0.02631578947368421
+      },
+      {
+        "rawRank": 3,
+        "displayRank": 3,
+        "points": 2,
+        "author": "モノカルチャー",
+        "answer": "知恵の輪は、力んだ一瞬を待たれてる気がして上手く触れません",
+        "percentile": 0.07894736842105263
+      },
+      {
+        "rawRank": 6,
+        "displayRank": 6,
+        "points": 2,
+        "author": "メソッド",
+        "answer": "知恵の輪は、力入れて作ってるので絶対マグマに落ちません",
+        "percentile": 0.15789473684210525
+      },
+      {
+        "rawRank": 8,
+        "displayRank": 9,
+        "points": 2,
+        "author": "ゑくれあ",
+        "answer": "知恵の輪は、力士が狭い道を通ったのが始まりではありません",
+        "percentile": 0.21052631578947367
+      },
+      {
+        "rawRank": 26,
+        "displayRank": 26,
+        "points": 3,
+        "author": "イマジゲン",
+        "answer": "知恵の輪は、力の弱い老人を肯定しません",
+        "percentile": 0.6842105263157895
+      }
+    ],
+    "submissions": 38,
+    "imageUrl": null,
+    "answers": [
+      {
+        "rawRank": 1,
+        "displayRank": 1,
+        "author": "POPOJI",
+        "answer": "知恵の輪は、力のある人を無害に見せる数分間ではありません",
+        "score": 141,
+        "voteRate": 0.96,
+        "votePoints": 3,
+        "isSelf": false
+      },
+      {
+        "rawRank": 2,
+        "displayRank": 2,
+        "author": "侍 in the sky",
+        "answer": "知恵の輪は、力の象徴という意味ではトロフィーと区別できません",
+        "score": 119,
+        "voteRate": 0.81,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 3,
+        "displayRank": 3,
+        "author": "モノカルチャー",
+        "answer": "知恵の輪は、力んだ一瞬を待たれてる気がして上手く触れません",
+        "score": 115,
+        "voteRate": 0.78,
+        "votePoints": 2,
+        "isSelf": false
+      },
+      {
+        "rawRank": 4,
+        "displayRank": 4,
+        "author": "パニック",
+        "answer": "知恵の輪は、力というか他人の部屋を想像するゲームでしかありません",
+        "score": 109,
+        "voteRate": 0.74,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 5,
+        "displayRank": 5,
+        "author": "佐原",
+        "answer": "知恵の輪は、力に溺れたワニ、しかも本物にしか見えません",
+        "score": 106,
+        "voteRate": 0.72,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 6,
+        "displayRank": 6,
+        "author": "メソッド",
+        "answer": "知恵の輪は、力入れて作ってるので絶対マグマに落ちません",
+        "score": 85,
+        "voteRate": 0.58,
+        "votePoints": 2,
+        "isSelf": false
+      },
+      {
+        "rawRank": 6,
+        "displayRank": 7,
+        "author": "仁義",
+        "answer": "知恵の輪は、力が余っていれば喪主が外しても構いません",
+        "score": 85,
+        "voteRate": 0.58,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 8,
+        "displayRank": 8,
+        "author": "ソトノトス",
+        "answer": "知恵の輪は、力が強い子供を集める光ではありません",
+        "score": 79,
+        "voteRate": 0.54,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 8,
+        "displayRank": 9,
+        "author": "ゑくれあ",
+        "answer": "知恵の輪は、力士が狭い道を通ったのが始まりではありません",
+        "score": 79,
+        "voteRate": 0.54,
+        "votePoints": 2,
+        "isSelf": false
+      },
+      {
+        "rawRank": 10,
+        "displayRank": 10,
+        "author": "モンキ一DTウキィ",
+        "answer": "知恵の輪は、力で解決して下さい。孫がすみません",
+        "score": 77,
+        "voteRate": 0.52,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 11,
+        "displayRank": 11,
+        "author": "ミッツ乾電池",
+        "answer": "知恵の輪は、力むと何だか宇宙を感じて...わたし今夜は眠れそうにありません",
+        "score": 73,
+        "voteRate": 0.5,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 12,
+        "displayRank": 12,
+        "author": "かめおか",
+        "answer": "知恵の輪は、力を入れた握手から発想を得た訳ではありません",
+        "score": 69,
+        "voteRate": 0.47,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 12,
+        "displayRank": 13,
+        "author": "味本気アジ",
+        "answer": "知恵の輪は、力が出なくなるくらい高い声の人が作ってるとしか思えません",
+        "score": 69,
+        "voteRate": 0.47,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 14,
+        "displayRank": 14,
+        "author": "背広びろびろ",
+        "answer": "知恵の輪は、力の歴史への入場はさせません",
+        "score": 68,
+        "voteRate": 0.46,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 15,
+        "displayRank": 15,
+        "author": "3ねこ",
+        "answer": "知恵の輪は、力仕事の後にこうなってしまう人ではありません",
+        "score": 67,
+        "voteRate": 0.46,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 15,
+        "displayRank": 16,
+        "author": "優死 とれま",
+        "answer": "知恵の輪は、力任せにカウンターに叩きつけても野菜の種しか貰えません",
+        "score": 67,
+        "voteRate": 0.46,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 17,
+        "displayRank": 17,
+        "author": "吉野家作造",
+        "answer": "知恵の輪は、力仕事のたびに弁当買うような人の耳には届きません",
+        "score": 65,
+        "voteRate": 0.44,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 18,
+        "displayRank": 18,
+        "author": "進展シティ",
+        "answer": "知恵の輪は、力持ちの人だから明るいみたいな決め付けはしません",
+        "score": 62,
+        "voteRate": 0.42,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 19,
+        "displayRank": 19,
+        "author": "すかいどん",
+        "answer": "知恵の輪は、力ずくでリュックを開ける先生からは教わりません",
+        "score": 61,
+        "voteRate": 0.41,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 19,
+        "displayRank": 20,
+        "author": "9分_",
+        "answer": "知恵の輪は、力いります。ランチ中の教授に声かけても構いません",
+        "score": 61,
+        "voteRate": 0.41,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 21,
+        "displayRank": 21,
+        "author": "きまぐれ",
+        "answer": "知恵の輪は、力いらず、指も４本で構いません",
+        "score": 59,
+        "voteRate": 0.4,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 21,
+        "displayRank": 22,
+        "author": "ノニバス",
+        "answer": "知恵の輪は、力でその形にしてる時点で勝負になってません",
+        "score": 59,
+        "voteRate": 0.4,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 23,
+        "displayRank": 23,
+        "author": "心拍",
+        "answer": "知恵の輪は、力仕事。逆に子供がとかもありません",
+        "score": 55,
+        "voteRate": 0.37,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 24,
+        "displayRank": 24,
+        "author": "長机",
+        "answer": "知恵の輪は、力強く抱きしめたい人が口に出す言葉ではありません",
+        "score": 54,
+        "voteRate": 0.37,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 25,
+        "displayRank": 25,
+        "author": "デメ朗",
+        "answer": "知恵の輪は、力士が片手に持ち始めてから興味がありません",
+        "score": 47,
+        "voteRate": 0.32,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 26,
+        "displayRank": 26,
+        "author": "イマジゲン",
+        "answer": "知恵の輪は、力の弱い老人を肯定しません",
+        "score": 44,
+        "voteRate": 0.3,
+        "votePoints": 3,
+        "isSelf": false
+      },
+      {
+        "rawRank": 27,
+        "displayRank": 27,
+        "author": "パトカー",
+        "answer": "知恵の輪は、力自慢の女の仕事。男がやっても笑えません",
+        "score": 42,
+        "voteRate": 0.29,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 28,
+        "displayRank": 28,
+        "author": "はひふーへ・ほーほほ",
+        "answer": "知恵の輪は、力点とかじゃないの。もう見てられません",
+        "score": 37,
+        "voteRate": 0.25,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 29,
+        "displayRank": 29,
+        "author": "スーパードライ",
+        "answer": "知恵の輪は、力でどうにかなる時もあるのでやってられません",
+        "score": 36,
+        "voteRate": 0.24,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 30,
+        "displayRank": 30,
+        "author": "ピュア氷",
+        "answer": "知恵の輪は、力関係がしっかりしてる今の職場だと伝えてくれる人がいません",
+        "score": 33,
+        "voteRate": 0.22,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 30,
+        "displayRank": 31,
+        "author": "西を見ると西日",
+        "answer": "知恵の輪は、力を自覚した人に渡しても勝手には喋り出しません",
+        "score": 33,
+        "voteRate": 0.22,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 32,
+        "displayRank": 32,
+        "author": "じゅしえぽ",
+        "answer": "知恵の輪は、力説されたところでしゃもじの代わりにはなりません",
+        "score": 31,
+        "voteRate": 0.21,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 33,
+        "displayRank": 33,
+        "author": "warukabi",
+        "answer": "知恵の輪は、力を思いっきり込めた時のクイズ王のうんこではありません",
+        "score": 30,
+        "voteRate": 0.2,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 34,
+        "displayRank": 34,
+        "author": "くのん",
+        "answer": "知恵の輪は、力任せに木材をぶつけ合ってたらできてた説。そんなアホは日本に居ません",
+        "score": 29,
+        "voteRate": 0.2,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 34,
+        "displayRank": 35,
+        "author": "ジュルジュル温泉!!",
+        "answer": "知恵の輪は、力を出しすぎな馬鹿野郎を目にすると動けません",
+        "score": 29,
+        "voteRate": 0.2,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 34,
+        "displayRank": 36,
+        "author": "たきざき",
+        "answer": "知恵の輪は、力士だらけの飲み会では何の役にも立ちません",
+        "score": 29,
+        "voteRate": 0.2,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 37,
+        "displayRank": 37,
+        "author": "ヘルシー帝",
+        "answer": "知恵の輪は、力じゃないと言った奴の肘がケーキに入った。舌打ちでロウソクは消えません",
+        "score": 27,
+        "voteRate": 0.18,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 38,
+        "displayRank": 38,
+        "author": "清水",
+        "answer": "知恵の輪は、力こぶには懐きません",
+        "score": 17,
+        "voteRate": 0.12,
+        "votePoints": null,
+        "isSelf": false
+      }
+    ],
+    "voters": 147
+  },
+  {
+    "id": 113,
+    "division": 2,
+    "label": "S30-3B（2部）",
+    "week": 11,
+    "seasonWeek": 3,
+    "prompt": "健康食品にハマっている人のブログで「本当か？」と思った部分",
+    "source": "https://oogiri-tmd.net/home/public/topic.php?id=t_3187c0cb7a06edc1",
+    "self": null,
+    "votes": [
+      {
+        "rawRank": 1,
+        "displayRank": 1,
+        "points": 2,
+        "author": "あたらく車",
+        "answer": "ハンモックに今日食べる分の野菜が乗ってた",
+        "percentile": 0.025
+      },
+      {
+        "rawRank": 7,
+        "displayRank": 7,
+        "points": 2,
+        "author": "完備",
+        "answer": "子供に人気のある仏像がヒントになりました",
+        "percentile": 0.175
+      },
+      {
+        "rawRank": 7,
+        "displayRank": 8,
+        "points": 2,
+        "author": "obasuma",
+        "answer": "ライターをマイクにして歌って喉がおかしくなった",
+        "percentile": 0.175
+      },
+      {
+        "rawRank": 13,
+        "displayRank": 13,
+        "points": 2,
+        "author": "りと度",
+        "answer": "風が強い日は、洗濯物が勝手に家の中まで運ばれてくる",
+        "percentile": 0.325
+      },
+      {
+        "rawRank": 16,
+        "displayRank": 16,
+        "points": 2,
+        "author": "さいぞう",
+        "answer": "交番で流行ってる水以外怖くて飲めないよ",
+        "percentile": 0.4
+      },
+      {
+        "rawRank": 22,
+        "displayRank": 23,
+        "points": 3,
+        "author": "縦割り",
+        "answer": "苦労を知らない海老は揚げると反る",
+        "percentile": 0.55
+      }
+    ],
+    "submissions": 40,
+    "imageUrl": null,
+    "answers": [
+      {
+        "rawRank": 1,
+        "displayRank": 1,
+        "author": "あたらく車",
+        "answer": "ハンモックに今日食べる分の野菜が乗ってた",
+        "score": 140,
+        "voteRate": 0.99,
+        "votePoints": 2,
+        "isSelf": false
+      },
+      {
+        "rawRank": 2,
+        "displayRank": 2,
+        "author": "うんこザウルス",
+        "answer": "家の窓を換気できないようにしたい",
+        "score": 87,
+        "voteRate": 0.62,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 3,
+        "displayRank": 3,
+        "author": "tan5.7゜",
+        "answer": "色んな人に一番似合うスーツを着せてきました",
+        "score": 84,
+        "voteRate": 0.6,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 4,
+        "displayRank": 4,
+        "author": "キャベツの裏側",
+        "answer": "肖像画で斜めになってる人にみんな騙されてる",
+        "score": 82,
+        "voteRate": 0.58,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 5,
+        "displayRank": 5,
+        "author": "さんれ",
+        "answer": "完全に髪がない女の人に印鑑をあげてしまった",
+        "score": 81,
+        "voteRate": 0.57,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 6,
+        "displayRank": 6,
+        "author": "中二階",
+        "answer": "屈んでる人は百姓にしか見えなくなりました",
+        "score": 77,
+        "voteRate": 0.55,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 7,
+        "displayRank": 7,
+        "author": "完備",
+        "answer": "子供に人気のある仏像がヒントになりました",
+        "score": 74,
+        "voteRate": 0.52,
+        "votePoints": 2,
+        "isSelf": false
+      },
+      {
+        "rawRank": 7,
+        "displayRank": 8,
+        "author": "obasuma",
+        "answer": "ライターをマイクにして歌って喉がおかしくなった",
+        "score": 74,
+        "voteRate": 0.52,
+        "votePoints": 2,
+        "isSelf": false
+      },
+      {
+        "rawRank": 9,
+        "displayRank": 9,
+        "author": "ミニお馬",
+        "answer": "嫌で辞めた市役所が小さな牧場になった",
+        "score": 73,
+        "voteRate": 0.52,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 10,
+        "displayRank": 10,
+        "author": "素うどん",
+        "answer": "裁判所の廊下に花を添えることができました",
+        "score": 71,
+        "voteRate": 0.5,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 11,
+        "displayRank": 11,
+        "author": "鴨蕎麦",
+        "answer": "空き瓶を並べた写真の奥で犬が立っている",
+        "score": 65,
+        "voteRate": 0.46,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 12,
+        "displayRank": 12,
+        "author": "モスクワ動物園2",
+        "answer": "学校ってこういうことだと思う！",
+        "score": 61,
+        "voteRate": 0.43,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 13,
+        "displayRank": 13,
+        "author": "りと度",
+        "answer": "風が強い日は、洗濯物が勝手に家の中まで運ばれてくる",
+        "score": 59,
+        "voteRate": 0.42,
+        "votePoints": 2,
+        "isSelf": false
+      },
+      {
+        "rawRank": 14,
+        "displayRank": 14,
+        "author": "mudman",
+        "answer": "定規を捨てたから夢でも足が速いんです",
+        "score": 58,
+        "voteRate": 0.41,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 15,
+        "displayRank": 15,
+        "author": "3人いるアニメの女性",
+        "answer": "しかし、2回連続で10円玉を入れられてしまった",
+        "score": 55,
+        "voteRate": 0.39,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 16,
+        "displayRank": 16,
+        "author": "さいぞう",
+        "answer": "交番で流行ってる水以外怖くて飲めないよ",
+        "score": 54,
+        "voteRate": 0.38,
+        "votePoints": 2,
+        "isSelf": false
+      },
+      {
+        "rawRank": 16,
+        "displayRank": 17,
+        "author": "せやかて苦労",
+        "answer": "くしゃみを止めるためにボールペンを握らせた",
+        "score": 54,
+        "voteRate": 0.38,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 18,
+        "displayRank": 18,
+        "author": "あぐくねる",
+        "answer": "狭い空間で子どもが楽しそうにしてる",
+        "score": 53,
+        "voteRate": 0.38,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 19,
+        "displayRank": 19,
+        "author": "しゅーこにゃん",
+        "answer": "散歩が終わった後、空がちょうど夕焼けになってる",
+        "score": 48,
+        "voteRate": 0.34,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 19,
+        "displayRank": 20,
+        "author": "グッチ裕三の歯",
+        "answer": "最近の東京なら道に落ちてるスカートだけで店開ける",
+        "score": 48,
+        "voteRate": 0.34,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 21,
+        "displayRank": 21,
+        "author": "灯油の日",
+        "answer": "他人の家の庭までなら無許可で入れている",
+        "score": 46,
+        "voteRate": 0.33,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 22,
+        "displayRank": 22,
+        "author": "ブレーキ",
+        "answer": "28年前。パソコンを山に還した日。",
+        "score": 45,
+        "voteRate": 0.32,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 22,
+        "displayRank": 23,
+        "author": "縦割り",
+        "answer": "苦労を知らない海老は揚げると反る",
+        "score": 45,
+        "voteRate": 0.32,
+        "votePoints": 3,
+        "isSelf": false
+      },
+      {
+        "rawRank": 22,
+        "displayRank": 24,
+        "author": "9れあ",
+        "answer": "分厚いのに載ってない事が多いです",
+        "score": 45,
+        "voteRate": 0.32,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 25,
+        "displayRank": 25,
+        "author": "ゆゆゆ♨️",
+        "answer": "ホームレスの自転車には敵いませんと工夫の数を比較する",
+        "score": 44,
+        "voteRate": 0.31,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 25,
+        "displayRank": 26,
+        "author": "金平糖",
+        "answer": "お酒飲んだ瞬間強烈にトンネルに引き寄せられてた",
+        "score": 44,
+        "voteRate": 0.31,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 27,
+        "displayRank": 27,
+        "author": "繁華外",
+        "answer": "住宅街には無料で使える水道があります",
+        "score": 43,
+        "voteRate": 0.3,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 28,
+        "displayRank": 28,
+        "author": "夏のワルプルギス",
+        "answer": "何年の何月に地元の大砲にあったこと全てインプットしました",
+        "score": 39,
+        "voteRate": 0.28,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 29,
+        "displayRank": 29,
+        "author": "やせくま",
+        "answer": "首に柚子味噌を塗ると母親の声になる",
+        "score": 34,
+        "voteRate": 0.24,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 30,
+        "displayRank": 30,
+        "author": "三ル貝",
+        "answer": "見るだけで自律神経が整う！潮干狩りの動画を限定公開中",
+        "score": 32,
+        "voteRate": 0.23,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 30,
+        "displayRank": 31,
+        "author": "樹上歌人",
+        "answer": "いいえ。その雄々しく咲いた寒菊が燃えているのを見ていたのです",
+        "score": 32,
+        "voteRate": 0.23,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 32,
+        "displayRank": 32,
+        "author": "ミトコンドリア",
+        "answer": "革靴の紐の細さを寸劇で表現してる",
+        "score": 29,
+        "voteRate": 0.21,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 33,
+        "displayRank": 33,
+        "author": "マジック添え",
+        "answer": "今日は健康診断に行ってきました‼︎検査の結果、善玉菌と悪玉菌の数がちょうど同じになっていてとてもうれしい気持ちになりました‼︎",
+        "score": 24,
+        "voteRate": 0.17,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 34,
+        "displayRank": 34,
+        "author": "2037",
+        "answer": "学生証を備えて、最終的にはアーティスト",
+        "score": 23,
+        "voteRate": 0.16,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 35,
+        "displayRank": 35,
+        "author": "日野茜",
+        "answer": "今では日課の肩たたきも回数が増えて",
+        "score": 22,
+        "voteRate": 0.16,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 36,
+        "displayRank": 36,
+        "author": "踊るダイソー",
+        "answer": "これを試し始めてから、余っている水槽が球に近づきました",
+        "score": 21,
+        "voteRate": 0.15,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 37,
+        "displayRank": 37,
+        "author": "ステキ",
+        "answer": "健康な犬が食べると、男嫌いになる",
+        "score": 19,
+        "voteRate": 0.13,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 37,
+        "displayRank": 38,
+        "author": "インサイド内側",
+        "answer": "ヤクルトの村上選手は応援していましたが、大リーグの村上選手は応援してないです",
+        "score": 19,
+        "voteRate": 0.13,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 39,
+        "displayRank": 39,
+        "author": "よこしまなストライプ",
+        "answer": "血色の良さと裏腹に笑顔が減っていく",
+        "score": 18,
+        "voteRate": 0.13,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 40,
+        "displayRank": 40,
+        "author": "天からの配膳",
+        "answer": "惣菜売り場が目立ってないスーパーを評論家のように指摘する",
+        "score": 13,
+        "voteRate": 0.09,
+        "votePoints": null,
+        "isSelf": false
+      }
+    ],
+    "voters": 141
+  },
+  {
+    "id": 114,
+    "division": 2,
+    "label": "S30-3C（2部）",
+    "week": 11,
+    "seasonWeek": 3,
+    "prompt": "画像で一言",
+    "source": "https://oogiri-tmd.net/home/public/topic.php?id=t_e4a9f22fb088bcd7",
+    "self": {
+      "rawRank": 19,
+      "displayRank": 19,
+      "answer": "こんなに広い空港なのに油断してる壁がない"
+    },
+    "votes": [
+      {
+        "rawRank": 1,
+        "displayRank": 1,
+        "points": 3,
+        "author": "ハムムン",
+        "answer": "お礼ってそんな瞬きみたいなのでいいの",
+        "percentile": 0.025
+      },
+      {
+        "rawRank": 2,
+        "displayRank": 2,
+        "points": 2,
+        "author": "虎猫",
+        "answer": "眠いときの数値なんか使うからだろ",
+        "percentile": 0.05
+      },
+      {
+        "rawRank": 2,
+        "displayRank": 3,
+        "points": 2,
+        "author": "awdtsc",
+        "answer": "これ以上拡大すると私の知ってる虫になります",
+        "percentile": 0.05
+      },
+      {
+        "rawRank": 17,
+        "displayRank": 17,
+        "points": 3,
+        "author": "3104",
+        "answer": "クジラの心臓とは僕たちのことだった",
+        "percentile": 0.425
+      },
+      {
+        "rawRank": 23,
+        "displayRank": 23,
+        "points": 2,
+        "author": "バケツマン",
+        "answer": "劇で見たことをそのままやってる？",
+        "percentile": 0.575
+      },
+      {
+        "rawRank": 34,
+        "displayRank": 34,
+        "points": 2,
+        "author": "たげ",
+        "answer": "親世代のアニメに影響を受け続けています！",
+        "percentile": 0.85
+      }
+    ],
+    "submissions": 40,
+    "imageUrl": "https://oogiri-tmd.net/home/public/image.php?id=t_e4a9f22fb088bcd7",
+    "answers": [
+      {
+        "rawRank": 1,
+        "displayRank": 1,
+        "author": "ハムムン",
+        "answer": "お礼ってそんな瞬きみたいなのでいいの",
+        "score": 93,
+        "voteRate": 0.67,
+        "votePoints": 3,
+        "isSelf": false
+      },
+      {
+        "rawRank": 2,
+        "displayRank": 2,
+        "author": "虎猫",
+        "answer": "眠いときの数値なんか使うからだろ",
+        "score": 87,
+        "voteRate": 0.63,
+        "votePoints": 2,
+        "isSelf": false
+      },
+      {
+        "rawRank": 2,
+        "displayRank": 3,
+        "author": "awdtsc",
+        "answer": "これ以上拡大すると私の知ってる虫になります",
+        "score": 87,
+        "voteRate": 0.63,
+        "votePoints": 2,
+        "isSelf": false
+      },
+      {
+        "rawRank": 4,
+        "displayRank": 4,
+        "author": "なめこんぶ",
+        "answer": "観覧車から出てきていい人の量か？",
+        "score": 86,
+        "voteRate": 0.62,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 5,
+        "displayRank": 5,
+        "author": "インマニ",
+        "answer": "こいつ優勝だろって野菜が次々と登場",
+        "score": 84,
+        "voteRate": 0.6,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 6,
+        "displayRank": 6,
+        "author": "みささぎ",
+        "answer": "いつも我々の親切は小学生で途絶える",
+        "score": 79,
+        "voteRate": 0.57,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 7,
+        "displayRank": 7,
+        "author": "ふりある",
+        "answer": "どうしても刀という扱いになります",
+        "score": 71,
+        "voteRate": 0.51,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 8,
+        "displayRank": 8,
+        "author": "kak",
+        "answer": "ずっと待ってた人にはたまらんよこれ",
+        "score": 68,
+        "voteRate": 0.49,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 9,
+        "displayRank": 9,
+        "author": "サービスバルーン",
+        "answer": "宝物みたいな毎日がまだ続いてるからだ！",
+        "score": 67,
+        "voteRate": 0.48,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 10,
+        "displayRank": 10,
+        "author": "SBSB",
+        "answer": "衣装に磁石を入れてる芝居だったのか",
+        "score": 66,
+        "voteRate": 0.47,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 11,
+        "displayRank": 11,
+        "author": "チャージャー",
+        "answer": "その前に子どもたちの限界がくる",
+        "score": 65,
+        "voteRate": 0.47,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 12,
+        "displayRank": 12,
+        "author": "アーチャーアーチャー",
+        "answer": "燃えることが目標の魚なんて居たか",
+        "score": 63,
+        "voteRate": 0.45,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 12,
+        "displayRank": 13,
+        "author": "即興曲",
+        "answer": "大人が漫画を紹介しないでほしい",
+        "score": 63,
+        "voteRate": 0.45,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 12,
+        "displayRank": 14,
+        "author": "昨今",
+        "answer": "かろうじてテープで繋がってるだけじゃねぇか",
+        "score": 63,
+        "voteRate": 0.45,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 15,
+        "displayRank": 15,
+        "author": "にこごり",
+        "answer": "魚を助けるためには連打しないとダメみたい",
+        "score": 62,
+        "voteRate": 0.45,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 16,
+        "displayRank": 16,
+        "author": "Haruru",
+        "answer": "地球で一番大きい氷が必要です",
+        "score": 61,
+        "voteRate": 0.44,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 17,
+        "displayRank": 17,
+        "author": "3104",
+        "answer": "クジラの心臓とは僕たちのことだった",
+        "score": 57,
+        "voteRate": 0.41,
+        "votePoints": 3,
+        "isSelf": false
+      },
+      {
+        "rawRank": 18,
+        "displayRank": 18,
+        "author": "林原よしき",
+        "answer": "なんとなくで一緒に駅まで行くかしら",
+        "score": 56,
+        "voteRate": 0.4,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 19,
+        "displayRank": 19,
+        "author": "昼崎",
+        "answer": "こんなに広い空港なのに油断してる壁がない",
+        "score": 55,
+        "voteRate": 0.4,
+        "votePoints": null,
+        "isSelf": true
+      },
+      {
+        "rawRank": 20,
+        "displayRank": 20,
+        "author": "大体いつも眠い人",
+        "answer": "小さい港だから鳥が痩せているのかもしれない",
+        "score": 54,
+        "voteRate": 0.39,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 21,
+        "displayRank": 21,
+        "author": "gas",
+        "answer": "ポストで送る気がないんだわきっと",
+        "score": 53,
+        "voteRate": 0.38,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 21,
+        "displayRank": 22,
+        "author": "左膝共同募金",
+        "answer": "うちの大学にもモザイクが掛かった",
+        "score": 53,
+        "voteRate": 0.38,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 23,
+        "displayRank": 23,
+        "author": "バケツマン",
+        "answer": "劇で見たことをそのままやってる？",
+        "score": 51,
+        "voteRate": 0.37,
+        "votePoints": 2,
+        "isSelf": false
+      },
+      {
+        "rawRank": 23,
+        "displayRank": 24,
+        "author": "ゆどら食品",
+        "answer": "どう見ても島で暮らしてる人の速度でした",
+        "score": 51,
+        "voteRate": 0.37,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 25,
+        "displayRank": 25,
+        "author": "神谷テクニカ",
+        "answer": "月が変だし、海岸に老人しか居ないわ",
+        "score": 44,
+        "voteRate": 0.32,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 25,
+        "displayRank": 26,
+        "author": "棗",
+        "answer": "山を削らないと取れない宝箱なんじゃないか",
+        "score": 44,
+        "voteRate": 0.32,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 25,
+        "displayRank": 27,
+        "author": "みちる🌻",
+        "answer": "居留守されてる間にこんな背が伸びますかね",
+        "score": 44,
+        "voteRate": 0.32,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 28,
+        "displayRank": 28,
+        "author": "納屋の鍵",
+        "answer": "映画がスマホ1つで撮れてしまいました",
+        "score": 42,
+        "voteRate": 0.3,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 29,
+        "displayRank": 29,
+        "author": "OYASSUU",
+        "answer": "金魚を引っ張り上げるための縄だったのか",
+        "score": 40,
+        "voteRate": 0.29,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 29,
+        "displayRank": 30,
+        "author": "ねこねずみ",
+        "answer": "今は漁師を名乗るタイミングじゃないです",
+        "score": 40,
+        "voteRate": 0.29,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 31,
+        "displayRank": 31,
+        "author": "木根島",
+        "answer": "爪切りを貸したら帰らなくなりましたね",
+        "score": 37,
+        "voteRate": 0.27,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 31,
+        "displayRank": 32,
+        "author": "しらすの煮付け",
+        "answer": "たくましい腕というのはピザ食べてた時の話ですか",
+        "score": 37,
+        "voteRate": 0.27,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 33,
+        "displayRank": 33,
+        "author": "平田",
+        "answer": "日本の銀行員に体幹は必要なかった",
+        "score": 34,
+        "voteRate": 0.24,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 34,
+        "displayRank": 34,
+        "author": "たげ",
+        "answer": "親世代のアニメに影響を受け続けています！",
+        "score": 33,
+        "voteRate": 0.24,
+        "votePoints": 2,
+        "isSelf": false
+      },
+      {
+        "rawRank": 35,
+        "displayRank": 35,
+        "author": "新快速誠",
+        "answer": "名前つけた罰は終わらないのか",
+        "score": 32,
+        "voteRate": 0.23,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 36,
+        "displayRank": 36,
+        "author": "め！",
+        "answer": "塔からだと失敗した人とかがちゃんと見えるぞ",
+        "score": 30,
+        "voteRate": 0.22,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 37,
+        "displayRank": 37,
+        "author": "tanishinn",
+        "answer": "ピコピコピコピコピコピコピコピコピコピコピコピコピコピコピコピコピコピコピコピコピコピコピコピコピコピコピコピコピコピコピコピコピコピコピコピコペチャ",
+        "score": 26,
+        "voteRate": 0.19,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 38,
+        "displayRank": 38,
+        "author": "二回転",
+        "answer": "当時の変態も、瓶から出られなくなることが珍しくなかった",
+        "score": 25,
+        "voteRate": 0.18,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 39,
+        "displayRank": 39,
+        "author": "ふじがた",
+        "answer": "しかも千載一遇のチャンスと見た",
+        "score": 22,
+        "voteRate": 0.16,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 40,
+        "displayRank": 40,
+        "author": "CanCel",
+        "answer": "錯覚って言えばなんでも信じると思われてる",
+        "score": 11,
+        "voteRate": 0.08,
+        "votePoints": null,
+        "isSelf": false
+      }
+    ],
+    "voters": 139
+  },
+  {
+    "id": 115,
+    "division": 2,
+    "label": "S30-3D（2部）",
+    "week": 11,
+    "seasonWeek": 3,
+    "prompt": "段ボールで建てられたホテルに寄せられた口コミ",
+    "source": "https://oogiri-tmd.net/home/public/topic.php?id=t_a1dfebd3cbee0498",
+    "self": null,
+    "votes": [
+      {
+        "rawRank": 2,
+        "displayRank": 2,
+        "points": 2,
+        "author": "じゃん",
+        "answer": "隣の部屋の番組の方が少し進んでるのが嫌だった",
+        "percentile": 0.05
+      },
+      {
+        "rawRank": 4,
+        "displayRank": 4,
+        "points": 3,
+        "author": "さいとむ",
+        "answer": "眠たいのに近くにラーメン屋がありました",
+        "percentile": 0.1
+      },
+      {
+        "rawRank": 7,
+        "displayRank": 8,
+        "points": 2,
+        "author": "ピンクジャム",
+        "answer": "私が偶然迷路の作り方を知ってただけでした",
+        "percentile": 0.175
+      },
+      {
+        "rawRank": 15,
+        "displayRank": 15,
+        "points": 2,
+        "author": "世界",
+        "answer": "巣穴を塞ぐ為の薬だと最初に説明すべき",
+        "percentile": 0.375
+      },
+      {
+        "rawRank": 20,
+        "displayRank": 20,
+        "points": 2,
+        "author": "ぴんふ",
+        "answer": "国旗は何かを拭くものではありません",
+        "percentile": 0.5
+      },
+      {
+        "rawRank": 20,
+        "displayRank": 21,
+        "points": 2,
+        "author": "讃美歌の行方",
+        "answer": "水槽を運んでて疲れた場所が一目で分かりました",
+        "percentile": 0.5
+      }
+    ],
+    "submissions": 40,
+    "imageUrl": null,
+    "answers": [
+      {
+        "rawRank": 1,
+        "displayRank": 1,
+        "author": "遠くを見ている",
+        "answer": "カメラマン辞めた友達にまた会えるのかと思った",
+        "score": 119,
+        "voteRate": 0.84,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 2,
+        "displayRank": 2,
+        "author": "じゃん",
+        "answer": "隣の部屋の番組の方が少し進んでるのが嫌だった",
+        "score": 114,
+        "voteRate": 0.8,
+        "votePoints": 2,
+        "isSelf": false
+      },
+      {
+        "rawRank": 3,
+        "displayRank": 3,
+        "author": "能動的三半規管",
+        "answer": "枕に巻いてある新聞が新しくて気持ち悪かった",
+        "score": 90,
+        "voteRate": 0.63,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 4,
+        "displayRank": 4,
+        "author": "さいとむ",
+        "answer": "眠たいのに近くにラーメン屋がありました",
+        "score": 88,
+        "voteRate": 0.62,
+        "votePoints": 3,
+        "isSelf": false
+      },
+      {
+        "rawRank": 5,
+        "displayRank": 5,
+        "author": "えすわい",
+        "answer": "これを書くことで段ボールが嫌いだと思われても困る",
+        "score": 83,
+        "voteRate": 0.58,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 6,
+        "displayRank": 6,
+        "author": "犬クジラ",
+        "answer": "素人に騙された人は反省してください",
+        "score": 78,
+        "voteRate": 0.55,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 7,
+        "displayRank": 7,
+        "author": "てっつぉ👓",
+        "answer": "まだあるんだと思って、もう一回泊まりました",
+        "score": 77,
+        "voteRate": 0.54,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 7,
+        "displayRank": 8,
+        "author": "ピンクジャム",
+        "answer": "私が偶然迷路の作り方を知ってただけでした",
+        "score": 77,
+        "voteRate": 0.54,
+        "votePoints": 2,
+        "isSelf": false
+      },
+      {
+        "rawRank": 9,
+        "displayRank": 9,
+        "author": "スピード",
+        "answer": "一回こぼしたら気持ちが楽になりました",
+        "score": 76,
+        "voteRate": 0.54,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 10,
+        "displayRank": 10,
+        "author": "グラス一杯の砂利",
+        "answer": "しかけ絵本みたいに畳まれて閉業してください",
+        "score": 75,
+        "voteRate": 0.53,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 11,
+        "displayRank": 11,
+        "author": "BBG",
+        "answer": "お辞儀が震えていたのでお酒に誘いました",
+        "score": 74,
+        "voteRate": 0.52,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 11,
+        "displayRank": 12,
+        "author": "否定から入るオンザビーチ",
+        "answer": "平日に全部取り替えたらいいと思う",
+        "score": 74,
+        "voteRate": 0.52,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 13,
+        "displayRank": 13,
+        "author": "Dシンカー",
+        "answer": "顔が優しくなったと言われることが多くなった",
+        "score": 71,
+        "voteRate": 0.5,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 14,
+        "displayRank": 14,
+        "author": "しろとら",
+        "answer": "評価するに値しません、ガム3つ",
+        "score": 68,
+        "voteRate": 0.48,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 15,
+        "displayRank": 15,
+        "author": "世界",
+        "answer": "巣穴を塞ぐ為の薬だと最初に説明すべき",
+        "score": 63,
+        "voteRate": 0.44,
+        "votePoints": 2,
+        "isSelf": false
+      },
+      {
+        "rawRank": 15,
+        "displayRank": 16,
+        "author": "virus菌",
+        "answer": "かつての少年が、皆さんの夢を叶えたという事です",
+        "score": 63,
+        "voteRate": 0.44,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 17,
+        "displayRank": 17,
+        "author": "ボンバーウィーメン",
+        "answer": "ランプ持ったら温泉から出れなくなりました",
+        "score": 60,
+        "voteRate": 0.42,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 18,
+        "displayRank": 18,
+        "author": "しざりEX",
+        "answer": "食堂ら辺はテープが本気出してて安心できた",
+        "score": 59,
+        "voteRate": 0.42,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 18,
+        "displayRank": 19,
+        "author": "フルーツスペシャリスト",
+        "answer": "煙と光だけで何か起きそうな感じがあった",
+        "score": 59,
+        "voteRate": 0.42,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 20,
+        "displayRank": 20,
+        "author": "ぴんふ",
+        "answer": "国旗は何かを拭くものではありません",
+        "score": 57,
+        "voteRate": 0.4,
+        "votePoints": 2,
+        "isSelf": false
+      },
+      {
+        "rawRank": 20,
+        "displayRank": 21,
+        "author": "讃美歌の行方",
+        "answer": "水槽を運んでて疲れた場所が一目で分かりました",
+        "score": 57,
+        "voteRate": 0.4,
+        "votePoints": 2,
+        "isSelf": false
+      },
+      {
+        "rawRank": 22,
+        "displayRank": 22,
+        "author": "イニイニ",
+        "answer": "芋の匂いが凄く、向かいの人と頷き合った",
+        "score": 53,
+        "voteRate": 0.37,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 23,
+        "displayRank": 23,
+        "author": "と〜かず",
+        "answer": "役者に魂がどうたら言ってました",
+        "score": 49,
+        "voteRate": 0.35,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 24,
+        "displayRank": 24,
+        "author": "啓蒙思想",
+        "answer": "国旗はよく手入れされてると思う",
+        "score": 45,
+        "voteRate": 0.32,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 25,
+        "displayRank": 25,
+        "author": "余馬",
+        "answer": "頭の中にあることを直接再現したものには大抵正面がない",
+        "score": 39,
+        "voteRate": 0.27,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 26,
+        "displayRank": 26,
+        "author": "生瀬遺伝",
+        "answer": "朝食バイキングは早起きしてでも見る価値アリ！",
+        "score": 38,
+        "voteRate": 0.27,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 26,
+        "displayRank": 27,
+        "author": "辛いところ",
+        "answer": "手すりにトゲが多くて本当に助かった",
+        "score": 38,
+        "voteRate": 0.27,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 28,
+        "displayRank": 28,
+        "author": "無敵税",
+        "answer": "ケトルに腕乗せたら二度と使えなくなった",
+        "score": 37,
+        "voteRate": 0.26,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 28,
+        "displayRank": 29,
+        "author": "ドど見",
+        "answer": "唐揚げ投げてからずっと頭痛そうでしたね",
+        "score": 37,
+        "voteRate": 0.26,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 30,
+        "displayRank": 30,
+        "author": "笑動的",
+        "answer": "宗教の本に栞が挟まってました",
+        "score": 36,
+        "voteRate": 0.25,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 31,
+        "displayRank": 31,
+        "author": "大根オロチ",
+        "answer": "唐辛子を咥えた鳩が自販機に閉じ込められてた",
+        "score": 34,
+        "voteRate": 0.24,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 32,
+        "displayRank": 32,
+        "author": "シャロン",
+        "answer": "弟子たちが土星見つけそうで危なかった",
+        "score": 33,
+        "voteRate": 0.23,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 33,
+        "displayRank": 33,
+        "author": "しょうりゅ",
+        "answer": "細い指で出稼ぎ、頭が下がります",
+        "score": 32,
+        "voteRate": 0.23,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 33,
+        "displayRank": 34,
+        "author": "オタマ弱者",
+        "answer": "値札を倒すまで紐の付いたライターだと分からなかった",
+        "score": 32,
+        "voteRate": 0.23,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 35,
+        "displayRank": 35,
+        "author": "ひまち",
+        "answer": "羽衣を自慢してた外国人生かしていいんですか",
+        "score": 30,
+        "voteRate": 0.21,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 36,
+        "displayRank": 36,
+        "author": "筆圧",
+        "answer": "庭の果物を盗むための列ができてた",
+        "score": 29,
+        "voteRate": 0.2,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 37,
+        "displayRank": 37,
+        "author": "空飛ぶタイヤ",
+        "answer": "政治に怒ってるおじさんが隣でした",
+        "score": 23,
+        "voteRate": 0.16,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 38,
+        "displayRank": 38,
+        "author": "銀の鰺",
+        "answer": "雑草は温めるべきだと思いませんか",
+        "score": 22,
+        "voteRate": 0.15,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 39,
+        "displayRank": 39,
+        "author": "荻野",
+        "answer": "スーパーの中にあって便利ですが、学生がたまに壁を持っていきます。",
+        "score": 14,
+        "voteRate": 0.1,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 40,
+        "displayRank": 40,
+        "author": "かなとん",
+        "answer": "部屋の中央に盛り塩があり、四隅に俯いたおじさんがいる",
+        "score": 7,
+        "voteRate": 0.05,
+        "votePoints": null,
+        "isSelf": false
+      }
+    ],
+    "voters": 142
+  },
+  {
+    "id": 116,
+    "division": 1,
+    "label": "S30-3A（1部）",
+    "week": 11,
+    "seasonWeek": 3,
+    "prompt": "人生のすべてを笑いに捧げてきた80歳のお笑い芸人に、こんな良いことがあった",
+    "source": "https://oogiri-tmd.net/home/public/topic.php?id=t_018f70033437e12f",
+    "self": null,
+    "votes": [
+      {
+        "rawRank": 1,
+        "displayRank": 1,
+        "points": 3,
+        "author": "だだり",
+        "answer": "自分が何人いたらみっともないか答えが出た",
+        "percentile": 0.022222222222222223
+      },
+      {
+        "rawRank": 3,
+        "displayRank": 3,
+        "points": 2,
+        "author": "あとひとつ流星群",
+        "answer": "お茶漬けをかき込む姿がカレンダーになった",
+        "percentile": 0.06666666666666667
+      },
+      {
+        "rawRank": 12,
+        "displayRank": 12,
+        "points": 2,
+        "author": "らうかった",
+        "answer": "蕎麦にも使われる水で車を洗ってたと知った",
+        "percentile": 0.26666666666666666
+      },
+      {
+        "rawRank": 15,
+        "displayRank": 15,
+        "points": 2,
+        "author": "凰蘭",
+        "answer": "舞妓が来た道を戻って自分の足跡を見てた",
+        "percentile": 0.3333333333333333
+      },
+      {
+        "rawRank": 15,
+        "displayRank": 16,
+        "points": 2,
+        "author": "二塁シャチ",
+        "answer": "バスガイドからの質問が自分にしか来なくなった",
+        "percentile": 0.3333333333333333
+      },
+      {
+        "rawRank": 30,
+        "displayRank": 30,
+        "points": 2,
+        "author": "サーバー",
+        "answer": "倒れそうな動物の威嚇にも深くお辞儀できた",
+        "percentile": 0.6666666666666666
+      },
+      {
+        "rawRank": 32,
+        "displayRank": 33,
+        "points": 2,
+        "author": "永栄",
+        "answer": "宇宙は有限ですよと若手に訂正された",
+        "percentile": 0.7111111111111111
+      },
+      {
+        "rawRank": 36,
+        "displayRank": 36,
+        "points": 3,
+        "author": "すでにショーン",
+        "answer": "フルーツの木が自分の家を貫通した",
+        "percentile": 0.8
+      }
+    ],
+    "submissions": 45,
+    "imageUrl": null,
+    "answers": [
+      {
+        "rawRank": 1,
+        "displayRank": 1,
+        "author": "だだり",
+        "answer": "自分が何人いたらみっともないか答えが出た",
+        "score": 89,
+        "voteRate": 0.79,
+        "votePoints": 3,
+        "isSelf": false
+      },
+      {
+        "rawRank": 2,
+        "displayRank": 2,
+        "author": "だだり",
+        "answer": "自分の楽屋が腕相撲をする場所になっていた",
+        "score": 82,
+        "voteRate": 0.73,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 3,
+        "displayRank": 3,
+        "author": "あとひとつ流星群",
+        "answer": "お茶漬けをかき込む姿がカレンダーになった",
+        "score": 80,
+        "voteRate": 0.71,
+        "votePoints": 2,
+        "isSelf": false
+      },
+      {
+        "rawRank": 4,
+        "displayRank": 4,
+        "author": "いろいろ",
+        "answer": "神社にあるような石が体の中で作られていた",
+        "score": 73,
+        "voteRate": 0.65,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 5,
+        "displayRank": 5,
+        "author": "いろいろ",
+        "answer": "土の上に直接立っているロッカーを見つけた",
+        "score": 66,
+        "voteRate": 0.58,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 6,
+        "displayRank": 6,
+        "author": "すでにショーン",
+        "answer": "海外のサッカー選手に股間を触られた",
+        "score": 65,
+        "voteRate": 0.58,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 7,
+        "displayRank": 7,
+        "author": "シャンプー剤",
+        "answer": "大学の頃に売ったバイクが吊るされて展示されてた",
+        "score": 61,
+        "voteRate": 0.54,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 7,
+        "displayRank": 8,
+        "author": "は？",
+        "answer": "日本では使えない形の蛇口をプレゼントされた",
+        "score": 61,
+        "voteRate": 0.54,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 9,
+        "displayRank": 9,
+        "author": "ドゥラちゃん",
+        "answer": "舞台に上げた子供が股の下から動かない",
+        "score": 57,
+        "voteRate": 0.5,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 10,
+        "displayRank": 10,
+        "author": "ドゥラちゃん",
+        "answer": "一日だけ劇場のどこに居てもいいと言われた",
+        "score": 56,
+        "voteRate": 0.5,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 11,
+        "displayRank": 11,
+        "author": "シャンプー剤",
+        "answer": "麦茶のタンクの中で渦ができてるのを見た",
+        "score": 54,
+        "voteRate": 0.48,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 12,
+        "displayRank": 12,
+        "author": "らうかった",
+        "answer": "蕎麦にも使われる水で車を洗ってたと知った",
+        "score": 53,
+        "voteRate": 0.47,
+        "votePoints": 2,
+        "isSelf": false
+      },
+      {
+        "rawRank": 13,
+        "displayRank": 13,
+        "author": "おお龍馬",
+        "answer": "夢に劇場が出てきて、俺死んだのかって言えた",
+        "score": 52,
+        "voteRate": 0.46,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 14,
+        "displayRank": 14,
+        "author": "かげよしの昼",
+        "answer": "しゃがむと電気がつく部屋だと気付いた",
+        "score": 50,
+        "voteRate": 0.44,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 15,
+        "displayRank": 15,
+        "author": "凰蘭",
+        "answer": "舞妓が来た道を戻って自分の足跡を見てた",
+        "score": 49,
+        "voteRate": 0.43,
+        "votePoints": 2,
+        "isSelf": false
+      },
+      {
+        "rawRank": 15,
+        "displayRank": 16,
+        "author": "二塁シャチ",
+        "answer": "バスガイドからの質問が自分にしか来なくなった",
+        "score": 49,
+        "voteRate": 0.43,
+        "votePoints": 2,
+        "isSelf": false
+      },
+      {
+        "rawRank": 17,
+        "displayRank": 17,
+        "author": "abcdefg",
+        "answer": "饅頭を捨てたらカバンに空きができた",
+        "score": 48,
+        "voteRate": 0.42,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 17,
+        "displayRank": 18,
+        "author": "shu",
+        "answer": "母校のホームページを見ただけで鼻が通ってる",
+        "score": 48,
+        "voteRate": 0.42,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 17,
+        "displayRank": 19,
+        "author": "shu",
+        "answer": "指をつり革の形のままにしてたらホテルに戻れた",
+        "score": 48,
+        "voteRate": 0.42,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 20,
+        "displayRank": 20,
+        "author": "エンジェル",
+        "answer": "自分が立っているべき場所に和太鼓が置かれてる",
+        "score": 46,
+        "voteRate": 0.41,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 21,
+        "displayRank": 21,
+        "author": "凰蘭",
+        "answer": "同級生の名札が大量に埋まってる公園があった",
+        "score": 44,
+        "voteRate": 0.39,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 22,
+        "displayRank": 22,
+        "author": "かげよしの昼",
+        "answer": "ぬいぐるみの凹んだ部分にお金が溜まってた",
+        "score": 41,
+        "voteRate": 0.36,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 23,
+        "displayRank": 23,
+        "author": "らうかった",
+        "answer": "神輿に使いたいと庭にあった木が回収された",
+        "score": 39,
+        "voteRate": 0.35,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 24,
+        "displayRank": 24,
+        "author": "永栄",
+        "answer": "ライブで動画を流そうとしたら映画が流れた",
+        "score": 38,
+        "voteRate": 0.34,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 24,
+        "displayRank": 25,
+        "author": "すぽんじ",
+        "answer": "完成したらコンビニを超えると言うビルを見せられた",
+        "score": 38,
+        "voteRate": 0.34,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 26,
+        "displayRank": 26,
+        "author": "あとひとつ流星群",
+        "answer": "畳まで舞ってきた雪が墨汁に着地した",
+        "score": 36,
+        "voteRate": 0.32,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 27,
+        "displayRank": 27,
+        "author": "日向あ",
+        "answer": "枯れ木を拾っただけで車の中から親指を立てられた",
+        "score": 35,
+        "voteRate": 0.31,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 28,
+        "displayRank": 28,
+        "author": "二塁シャチ",
+        "answer": "壊れたカーナビが昔失敗したデートを再現した",
+        "score": 34,
+        "voteRate": 0.3,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 29,
+        "displayRank": 29,
+        "author": "まな！",
+        "answer": "遺言書を読んだ弁護士が、一箇所だけ読み直した",
+        "score": 32,
+        "voteRate": 0.28,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 30,
+        "displayRank": 30,
+        "author": "サーバー",
+        "answer": "倒れそうな動物の威嚇にも深くお辞儀できた",
+        "score": 31,
+        "voteRate": 0.27,
+        "votePoints": 2,
+        "isSelf": false
+      },
+      {
+        "rawRank": 30,
+        "displayRank": 31,
+        "author": "エンジェル",
+        "answer": "台本に寺から抜け出してきた人だと書かれてた",
+        "score": 31,
+        "voteRate": 0.27,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 32,
+        "displayRank": 32,
+        "author": "ちょくりんちょ",
+        "answer": "鉄板触ってるとこを海外の俳優が見に来る",
+        "score": 30,
+        "voteRate": 0.27,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 32,
+        "displayRank": 33,
+        "author": "永栄",
+        "answer": "宇宙は有限ですよと若手に訂正された",
+        "score": 30,
+        "voteRate": 0.27,
+        "votePoints": 2,
+        "isSelf": false
+      },
+      {
+        "rawRank": 34,
+        "displayRank": 34,
+        "author": "サーバー",
+        "answer": "おかわりの声を聞くために女優が休みを取った",
+        "score": 28,
+        "voteRate": 0.25,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 35,
+        "displayRank": 35,
+        "author": "日向あ",
+        "answer": "ベンチで座ってる学生に似合う髪色を聞かれた",
+        "score": 25,
+        "voteRate": 0.22,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 36,
+        "displayRank": 36,
+        "author": "すでにショーン",
+        "answer": "フルーツの木が自分の家を貫通した",
+        "score": 24,
+        "voteRate": 0.21,
+        "votePoints": 3,
+        "isSelf": false
+      },
+      {
+        "rawRank": 36,
+        "displayRank": 37,
+        "author": "すぽんじ",
+        "answer": "踏んづけた小銭が財布の中で曲がった",
+        "score": 24,
+        "voteRate": 0.21,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 38,
+        "displayRank": 38,
+        "author": "723",
+        "answer": "時間を叫ぶときの口で、と合唱のアドバイスされた",
+        "score": 23,
+        "voteRate": 0.2,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 39,
+        "displayRank": 39,
+        "author": "723",
+        "answer": "すれ違った中学生に最近の鏡餅どう？と聞かれた",
+        "score": 22,
+        "voteRate": 0.19,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 39,
+        "displayRank": 40,
+        "author": "おお龍馬",
+        "answer": "ひまわりにシャツをかける感じが丁度一周した",
+        "score": 22,
+        "voteRate": 0.19,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 41,
+        "displayRank": 41,
+        "author": "お城",
+        "answer": "地元の募金を使われて、東京タワーの先端に立った",
+        "score": 19,
+        "voteRate": 0.17,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 41,
+        "displayRank": 42,
+        "author": "abcdefg",
+        "answer": "初めて手にした紙袋が想像してたのと全く一緒だった",
+        "score": 19,
+        "voteRate": 0.17,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 43,
+        "displayRank": 43,
+        "author": "は？",
+        "answer": "初めて描いた自画像がゴキブリの絵として売れた",
+        "score": 15,
+        "voteRate": 0.13,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 44,
+        "displayRank": 44,
+        "author": "お城",
+        "answer": "傘が逆さまになった状態で灯台の光に照らされた",
+        "score": 14,
+        "voteRate": 0.12,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 45,
+        "displayRank": 45,
+        "author": "まな！",
+        "answer": "コントの中でしか存在しなかった町が海抜を持った",
+        "score": 11,
+        "voteRate": 0.1,
+        "votePoints": null,
+        "isSelf": false
+      }
+    ],
+    "voters": 113
+  },
+  {
+    "id": 117,
+    "division": 1,
+    "label": "S30-3B（1部）",
+    "week": 11,
+    "seasonWeek": 3,
+    "prompt": "？吹き出しに入るセリフは？",
+    "source": "https://oogiri-tmd.net/home/public/topic.php?id=t_a4c7d4525bde6f58",
+    "self": null,
+    "votes": [
+      {
+        "rawRank": 3,
+        "displayRank": 3,
+        "points": 3,
+        "author": "根岸",
+        "answer": "日本を盛り上げた筒って…",
+        "percentile": 0.06382978723404255
+      },
+      {
+        "rawRank": 9,
+        "displayRank": 9,
+        "points": 3,
+        "author": "人々",
+        "answer": "なんだよこれ\n自主的に\nやってんのか",
+        "percentile": 0.19148936170212766
+      },
+      {
+        "rawRank": 9,
+        "displayRank": 10,
+        "points": 2,
+        "author": "アオリーカ",
+        "answer": "似顔絵屋さんは\nお休みしなきゃ…",
+        "percentile": 0.19148936170212766
+      },
+      {
+        "rawRank": 18,
+        "displayRank": 18,
+        "points": 2,
+        "author": "ばたんきゅー",
+        "answer": "玄関などの\n一秒一秒が\nお墓に繋がってる",
+        "percentile": 0.3829787234042553
+      },
+      {
+        "rawRank": 18,
+        "displayRank": 20,
+        "points": 2,
+        "author": "修行修行",
+        "answer": "芝生を整える事\nだけが男の生き方なんだ",
+        "percentile": 0.3829787234042553
+      },
+      {
+        "rawRank": 22,
+        "displayRank": 22,
+        "points": 2,
+        "author": "根岸",
+        "answer": "ハワイにこんな家族が…",
+        "percentile": 0.46808510638297873
+      },
+      {
+        "rawRank": 34,
+        "displayRank": 34,
+        "points": 2,
+        "author": "煮込みVUITTON",
+        "answer": "改札の中で\n働く人は何？",
+        "percentile": 0.723404255319149
+      }
+    ],
+    "submissions": 47,
+    "imageUrl": "https://oogiri-tmd.net/home/public/image.php?id=t_a4c7d4525bde6f58",
+    "answers": [
+      {
+        "rawRank": 1,
+        "displayRank": 1,
+        "author": "寝坊",
+        "answer": "梅の花\n見事に開く",
+        "score": 127,
+        "voteRate": 1.09,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 2,
+        "displayRank": 2,
+        "author": "アオリーカ",
+        "answer": "ナイフの絵だと\n思われてない…",
+        "score": 115,
+        "voteRate": 0.98,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 3,
+        "displayRank": 3,
+        "author": "根岸",
+        "answer": "日本を盛り上げた筒って…",
+        "score": 110,
+        "voteRate": 0.94,
+        "votePoints": 3,
+        "isSelf": false
+      },
+      {
+        "rawRank": 4,
+        "displayRank": 4,
+        "author": "懐かしむ会",
+        "answer": "あと意外と大泥棒\nが背低い…",
+        "score": 86,
+        "voteRate": 0.74,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 5,
+        "displayRank": 5,
+        "author": "懐かしむ会",
+        "answer": "メアド盗まれただけじゃねえか",
+        "score": 79,
+        "voteRate": 0.68,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 6,
+        "displayRank": 6,
+        "author": "サカキ",
+        "answer": "小さい寺から\n覚えてしまうんが\n俺の弱さや",
+        "score": 78,
+        "voteRate": 0.67,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 7,
+        "displayRank": 7,
+        "author": "サウラダー",
+        "answer": "猛獣ってすぐ横の生き物を食べるんじゃないのか",
+        "score": 76,
+        "voteRate": 0.65,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 8,
+        "displayRank": 8,
+        "author": "生存権",
+        "answer": "全部お米に関わる\n機械だったのか",
+        "score": 71,
+        "voteRate": 0.61,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 9,
+        "displayRank": 9,
+        "author": "人々",
+        "answer": "なんだよこれ\n自主的に\nやってんのか",
+        "score": 70,
+        "voteRate": 0.6,
+        "votePoints": 3,
+        "isSelf": false
+      },
+      {
+        "rawRank": 9,
+        "displayRank": 10,
+        "author": "アオリーカ",
+        "answer": "似顔絵屋さんは\nお休みしなきゃ…",
+        "score": 70,
+        "voteRate": 0.6,
+        "votePoints": 2,
+        "isSelf": false
+      },
+      {
+        "rawRank": 11,
+        "displayRank": 11,
+        "author": "ピンクマン",
+        "answer": "布団の中でピースしたのなんだったんだよ",
+        "score": 69,
+        "voteRate": 0.59,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 12,
+        "displayRank": 12,
+        "author": "坂本",
+        "answer": "そのうち道で\nちょっとした服を\n売りそうだな俺",
+        "score": 66,
+        "voteRate": 0.56,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 13,
+        "displayRank": 13,
+        "author": "爽",
+        "answer": "冠の行方は？",
+        "score": 65,
+        "voteRate": 0.56,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 13,
+        "displayRank": 14,
+        "author": "あの日のニンニ",
+        "answer": "みんなには\n昼間の灯台が\n間抜けに見えるのか",
+        "score": 65,
+        "voteRate": 0.56,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 15,
+        "displayRank": 15,
+        "author": "みこ",
+        "answer": "意味わかんない\nもう日本に来るなってこと？",
+        "score": 64,
+        "voteRate": 0.55,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 16,
+        "displayRank": 16,
+        "author": "贖罪",
+        "answer": "石鹸って自分の力で回るもんだろ",
+        "score": 63,
+        "voteRate": 0.54,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 17,
+        "displayRank": 17,
+        "author": "お化けぬこ",
+        "answer": "参った、本当に釣り堀を気にかけてくれている",
+        "score": 58,
+        "voteRate": 0.5,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 18,
+        "displayRank": 18,
+        "author": "ばたんきゅー",
+        "answer": "玄関などの\n一秒一秒が\nお墓に繋がってる",
+        "score": 54,
+        "voteRate": 0.46,
+        "votePoints": 2,
+        "isSelf": false
+      },
+      {
+        "rawRank": 18,
+        "displayRank": 19,
+        "author": "爽",
+        "answer": "この温度じゃ蛇が死ぬ…！",
+        "score": 54,
+        "voteRate": 0.46,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 18,
+        "displayRank": 20,
+        "author": "修行修行",
+        "answer": "芝生を整える事\nだけが男の生き方なんだ",
+        "score": 54,
+        "voteRate": 0.46,
+        "votePoints": 2,
+        "isSelf": false
+      },
+      {
+        "rawRank": 21,
+        "displayRank": 21,
+        "author": "寝坊",
+        "answer": "土砂崩れに\n原因はない",
+        "score": 51,
+        "voteRate": 0.44,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 22,
+        "displayRank": 22,
+        "author": "根岸",
+        "answer": "ハワイにこんな家族が…",
+        "score": 50,
+        "voteRate": 0.43,
+        "votePoints": 2,
+        "isSelf": false
+      },
+      {
+        "rawRank": 22,
+        "displayRank": 23,
+        "author": "入れ歯型乳歯",
+        "answer": "まったく困った人だ\n時代で呼び方が違う\nなんて…",
+        "score": 50,
+        "voteRate": 0.43,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 24,
+        "displayRank": 24,
+        "author": "光龍騎神サジット・アポロドラゴン",
+        "answer": "ロケット\n生まれました",
+        "score": 48,
+        "voteRate": 0.41,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 25,
+        "displayRank": 25,
+        "author": "ばたんきゅー",
+        "answer": "釣りにも来なかったら\n最悪なんじゃないか？",
+        "score": 46,
+        "voteRate": 0.39,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 26,
+        "displayRank": 26,
+        "author": "あの日のニンニ",
+        "answer": "じゃあ\nうちの水道って\nどこに繋がってんの",
+        "score": 44,
+        "voteRate": 0.38,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 26,
+        "displayRank": 27,
+        "author": "入れ歯型乳歯",
+        "answer": "これ以上\n僕のリュックは\n軽くなりませんよ",
+        "score": 44,
+        "voteRate": 0.38,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 28,
+        "displayRank": 28,
+        "author": "贖罪",
+        "answer": "そらラグビー部も肩貸すわ！",
+        "score": 43,
+        "voteRate": 0.37,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 28,
+        "displayRank": 29,
+        "author": "尊敬ラーメン屋",
+        "answer": "最近ずっと芸人\n気味！",
+        "score": 43,
+        "voteRate": 0.37,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 28,
+        "displayRank": 30,
+        "author": "安藤龍",
+        "answer": "これじゃお酒みたいな名前を書いただけの人じゃないか",
+        "score": 43,
+        "voteRate": 0.37,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 31,
+        "displayRank": 31,
+        "author": "ピンクマン",
+        "answer": "網にも水は染み込むって頭ではわかってるんだよ",
+        "score": 42,
+        "voteRate": 0.36,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 32,
+        "displayRank": 32,
+        "author": "お化けぬこ",
+        "answer": "カラオケで借りた\nスリッパが今に\nなってありがたい",
+        "score": 41,
+        "voteRate": 0.35,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 32,
+        "displayRank": 33,
+        "author": "uq",
+        "answer": "やっぱりあれ\n食器が通り過ぎたよな",
+        "score": 41,
+        "voteRate": 0.35,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 34,
+        "displayRank": 34,
+        "author": "煮込みVUITTON",
+        "answer": "改札の中で\n働く人は何？",
+        "score": 40,
+        "voteRate": 0.34,
+        "votePoints": 2,
+        "isSelf": false
+      },
+      {
+        "rawRank": 35,
+        "displayRank": 35,
+        "author": "uq",
+        "answer": "説明もなく\nカプセルを配るな",
+        "score": 38,
+        "voteRate": 0.32,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 36,
+        "displayRank": 36,
+        "author": "人々",
+        "answer": "当時の俺は\n旅人だった",
+        "score": 31,
+        "voteRate": 0.26,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 36,
+        "displayRank": 37,
+        "author": "安藤龍",
+        "answer": "こうなったらあのカカシを家に入れよう",
+        "score": 31,
+        "voteRate": 0.26,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 36,
+        "displayRank": 38,
+        "author": "坂本",
+        "answer": "年取ったら有名なお茶を飲み比べる旅行してそう",
+        "score": 31,
+        "voteRate": 0.26,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 36,
+        "displayRank": 39,
+        "author": "しゅにく",
+        "answer": "頭の中が熱い感覚は\n確かにあったんだよ",
+        "score": 31,
+        "voteRate": 0.26,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 40,
+        "displayRank": 40,
+        "author": "光龍騎神サジット・アポロドラゴン",
+        "answer": "料理で戦争を止めます",
+        "score": 28,
+        "voteRate": 0.24,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 41,
+        "displayRank": 41,
+        "author": "生存権",
+        "answer": "じゃあ俺の財布に\n住んでたのは何",
+        "score": 27,
+        "voteRate": 0.23,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 42,
+        "displayRank": 42,
+        "author": "みこ",
+        "answer": "正論すら一言でバッサリ\n切り捨てるスタイル\n流石だ…",
+        "score": 23,
+        "voteRate": 0.2,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 43,
+        "displayRank": 43,
+        "author": "尊敬ラーメン屋",
+        "answer": "お蔵で洋服の\n奪い合いってか！",
+        "score": 20,
+        "voteRate": 0.17,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 44,
+        "displayRank": 44,
+        "author": "サウラダー",
+        "answer": "教室に入ったら馬鹿な自分が居る！",
+        "score": 19,
+        "voteRate": 0.16,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 45,
+        "displayRank": 45,
+        "author": "サカキ",
+        "answer": "服を裏返しに干す\nだけでここまで\n母に似るんか",
+        "score": 16,
+        "voteRate": 0.14,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 46,
+        "displayRank": 46,
+        "author": "しゅにく",
+        "answer": "鉄塔の上で撮った写真を回収させてください！",
+        "score": 11,
+        "voteRate": 0.09,
+        "votePoints": null,
+        "isSelf": false
+      },
+      {
+        "rawRank": 47,
+        "displayRank": 47,
+        "author": "修行修行",
+        "answer": "さっきから口の中が\n鉛みたいな味なんだ",
+        "score": 9,
+        "voteRate": 0.08,
+        "votePoints": null,
+        "isSelf": false
+      }
+    ],
+    "voters": 117
+  }
+]
