@@ -1,6 +1,6 @@
 {
   "event": "hangiri7",
-  "generatedAt": "2026-11-30T13:08:05.296531+00:00",
+  "generatedAt": "2026-12-14T13:50:02.778558+00:00",
   "rounds": [
     {
       "round": 1,
@@ -11347,12 +11347,443 @@
           ]
         }
       ]
+    },
+    {
+      "round": 5,
+      "matchId": "67788682-f381-4ec2-912f-97ff73037904",
+      "name": "準決勝",
+      "adminMessage": "1グループ9人、上位4人が勝ち抜け\n※準決勝からフリップ形式です",
+      "source": "https://oogiri-mi.com/hangiri7/match/67788682-f381-4ec2-912f-97ff73037904",
+      "groups": [
+        {
+          "id": "92880145-243b-4df8-9cbd-2ba54c14fb41",
+          "group": "グループA",
+          "displayOrder": 1,
+          "prompt": "全員ぶっつけ本番のアドリブ結婚式で、会場が揺れるほど盛り上がった瞬間",
+          "promptType": "text",
+          "imageUrl": "",
+          "provider": "",
+          "submissions": 9,
+          "voters": 107,
+          "advancementCount": 4,
+          "source": "https://oogiri-mi.com/hangiri7/theme/92880145-243b-4df8-9cbd-2ba54c14fb41",
+          "answers": [
+            {
+              "position": 1,
+              "rank": 1,
+              "postId": "43833688-8436-48ce-91c1-c95cd2a965c8",
+              "author": "ピンクマン",
+              "answer": "袋で一気に運ぶというのを子供が思いついた",
+              "blanks": [
+                null,
+                null,
+                null
+              ],
+              "totalScore": 152,
+              "voteRate": 1.42,
+              "voteBreakdown": {
+                "2": 40,
+                "3": 16,
+                "4": 6
+              },
+              "isSelf": false,
+              "passed": true,
+              "selfVote": 3
+            },
+            {
+              "position": 2,
+              "rank": 2,
+              "postId": "4ec04f90-ecd9-4e1d-a275-03c30cc8d962",
+              "author": "サカキ",
+              "answer": "ピアノをどけて出てきたコンセントで噴水が動いた",
+              "blanks": [
+                null,
+                null,
+                null
+              ],
+              "totalScore": 142,
+              "voteRate": 1.33,
+              "voteBreakdown": {
+                "2": 29,
+                "3": 20,
+                "4": 6
+              },
+              "isSelf": false,
+              "passed": true,
+              "selfVote": 0
+            },
+            {
+              "position": 3,
+              "rank": 3,
+              "postId": "e29705ea-d830-4599-a654-a9d39d166abc",
+              "author": "だだり",
+              "answer": "タンバリンに母校の名前が入ってて演奏止めた",
+              "blanks": [
+                null,
+                null,
+                null
+              ],
+              "totalScore": 109,
+              "voteRate": 1.02,
+              "voteBreakdown": {
+                "2": 33,
+                "3": 13,
+                "4": 1
+              },
+              "isSelf": false,
+              "passed": true,
+              "selfVote": 0
+            },
+            {
+              "position": 4,
+              "rank": 4,
+              "postId": "edc39fb9-535e-4994-85d0-a20921b4eb36",
+              "author": "じゃん",
+              "answer": "おかわりの時に鳴らすベルが髪の毛に絡まった",
+              "blanks": [
+                null,
+                null,
+                null
+              ],
+              "totalScore": 97,
+              "voteRate": 0.91,
+              "voteBreakdown": {
+                "2": 30,
+                "3": 11,
+                "4": 1
+              },
+              "isSelf": false,
+              "passed": true,
+              "selfVote": 0
+            },
+            {
+              "position": 5,
+              "rank": 5,
+              "postId": "7d9a9bae-c597-4d8a-b8cb-4b91754e2693",
+              "author": "修行修行",
+              "answer": "台車がぶっ壊れた時の音がどの話よりも説得力があった",
+              "blanks": [
+                null,
+                null,
+                null
+              ],
+              "totalScore": 86,
+              "voteRate": 0.8,
+              "voteBreakdown": {
+                "2": 27,
+                "3": 8,
+                "4": 2
+              },
+              "isSelf": false,
+              "passed": false,
+              "selfVote": 0
+            },
+            {
+              "position": 6,
+              "rank": 6,
+              "postId": "8fd561ec-88e4-4228-a8b3-1dd962603d95",
+              "author": "シルバータント",
+              "answer": "新幹線から運ばれてきたソファで写真を撮ってる",
+              "blanks": [
+                null,
+                null,
+                null
+              ],
+              "totalScore": 85,
+              "voteRate": 0.79,
+              "voteBreakdown": {
+                "2": 23,
+                "3": 13
+              },
+              "isSelf": false,
+              "passed": false,
+              "selfVote": 2
+            },
+            {
+              "position": 7,
+              "rank": 7,
+              "postId": "ff6586b3-fe0e-4742-bdee-ff5127359aa3",
+              "author": "寝坊",
+              "answer": "照明の操作に思ったより自由度がある",
+              "blanks": [
+                null,
+                null,
+                null
+              ],
+              "totalScore": 72,
+              "voteRate": 0.67,
+              "voteBreakdown": {
+                "2": 21,
+                "3": 10
+              },
+              "isSelf": false,
+              "passed": false,
+              "selfVote": 2
+            },
+            {
+              "position": 8,
+              "rank": 8,
+              "postId": "0935af4b-9a21-40fb-851b-24b544c9bb97",
+              "author": "723",
+              "answer": "新婦のために投げた口紅が\n天井まで届きそうだった",
+              "blanks": [
+                null,
+                null,
+                null
+              ],
+              "totalScore": 70,
+              "voteRate": 0.65,
+              "voteBreakdown": {
+                "2": 19,
+                "3": 8,
+                "4": 2
+              },
+              "isSelf": false,
+              "passed": false,
+              "selfVote": 2
+            },
+            {
+              "position": 9,
+              "rank": 8,
+              "postId": "d7aac828-cb10-450a-b2c9-6d9b8f8b9bc8",
+              "author": "とも",
+              "answer": "アンティークの鍵みたいなやつに温度があるという話になった",
+              "blanks": [
+                null,
+                null,
+                null
+              ],
+              "totalScore": 70,
+              "voteRate": 0.65,
+              "voteBreakdown": {
+                "2": 29,
+                "3": 4
+              },
+              "isSelf": false,
+              "passed": false,
+              "selfVote": 0
+            }
+          ]
+        },
+        {
+          "id": "b0901057-13c7-4bc0-b602-62100bde5885",
+          "group": "グループB",
+          "displayOrder": 2,
+          "prompt": "生放送のテレビショッピングで、商品の掃除機が高速回転して爆発してしまった後にとった出演者のファインプレー",
+          "promptType": "text",
+          "imageUrl": "",
+          "provider": "",
+          "submissions": 9,
+          "voters": 108,
+          "advancementCount": 4,
+          "source": "https://oogiri-mi.com/hangiri7/theme/b0901057-13c7-4bc0-b602-62100bde5885",
+          "answers": [
+            {
+              "position": 1,
+              "rank": 1,
+              "postId": "2b0bcfb6-0767-49bb-8d93-606d9a92ae67",
+              "author": "シャンプー剤",
+              "answer": "俺はどうすんのと濡れてる着物で登場する",
+              "blanks": [
+                null,
+                null,
+                null
+              ],
+              "totalScore": 196,
+              "voteRate": 1.81,
+              "voteBreakdown": {
+                "2": 41,
+                "3": 30,
+                "4": 6
+              },
+              "isSelf": false,
+              "passed": true,
+              "selfVote": 3
+            },
+            {
+              "position": 2,
+              "rank": 2,
+              "postId": "c68596d1-f7e1-4db2-a4cc-f6d1a76fd0cd",
+              "author": "bmo",
+              "answer": "行きたいところに行けたかなと話しながら破片を集めてる",
+              "blanks": [
+                null,
+                null,
+                null
+              ],
+              "totalScore": 152,
+              "voteRate": 1.41,
+              "voteBreakdown": {
+                "2": 41,
+                "3": 18,
+                "4": 4
+              },
+              "isSelf": false,
+              "passed": true,
+              "selfVote": 2
+            },
+            {
+              "position": 3,
+              "rank": 3,
+              "postId": "dbb3708b-1599-4f39-a157-0b29cebd650a",
+              "author": "煮込みVUITTON",
+              "answer": "うちわを一振りして本当に小さい爆発だったと記憶させた",
+              "blanks": [
+                null,
+                null,
+                null
+              ],
+              "totalScore": 127,
+              "voteRate": 1.18,
+              "voteBreakdown": {
+                "2": 31,
+                "3": 11,
+                "4": 8
+              },
+              "isSelf": false,
+              "passed": true,
+              "selfVote": 0
+            },
+            {
+              "position": 4,
+              "rank": 4,
+              "postId": "6146bbb7-37d0-41ef-b2ac-bab1826e7d2c",
+              "author": "優死 とれま",
+              "answer": "化粧しただけの果物がスタッフに混じってると見破った",
+              "blanks": [
+                null,
+                null,
+                null
+              ],
+              "totalScore": 124,
+              "voteRate": 1.15,
+              "voteBreakdown": {
+                "2": 28,
+                "3": 16,
+                "4": 5
+              },
+              "isSelf": false,
+              "passed": true,
+              "selfVote": 2
+            },
+            {
+              "position": 5,
+              "rank": 5,
+              "postId": "1dfdf173-3815-4da8-b660-df6aab5e7305",
+              "author": "坂本",
+              "answer": "ゴミで服を作る学生が増えてるらしいねと話題を変えた",
+              "blanks": [
+                null,
+                null,
+                null
+              ],
+              "totalScore": 109,
+              "voteRate": 1.01,
+              "voteBreakdown": {
+                "2": 28,
+                "3": 15,
+                "4": 2
+              },
+              "isSelf": false,
+              "passed": false,
+              "selfVote": 0
+            },
+            {
+              "position": 6,
+              "rank": 6,
+              "postId": "9dba3c55-07e4-41b4-aaf8-e52e269dbdf3",
+              "author": "神谷テクニカ",
+              "answer": "さすが！テレビには神様がいません！と叫んだ",
+              "blanks": [
+                null,
+                null,
+                null
+              ],
+              "totalScore": 95,
+              "voteRate": 0.88,
+              "voteBreakdown": {
+                "2": 41,
+                "3": 3,
+                "4": 1
+              },
+              "isSelf": false,
+              "passed": false,
+              "selfVote": 2
+            },
+            {
+              "position": 7,
+              "rank": 7,
+              "postId": "5478a633-b401-4d56-809d-99bf3cbedc2c",
+              "author": "ねこねずみ",
+              "answer": "もう1台持ってきて炎を吸い込んだ",
+              "blanks": [
+                null,
+                null,
+                null
+              ],
+              "totalScore": 74,
+              "voteRate": 0.69,
+              "voteBreakdown": {
+                "2": 18,
+                "3": 10,
+                "4": 2
+              },
+              "isSelf": false,
+              "passed": false,
+              "selfVote": 0
+            },
+            {
+              "position": 8,
+              "rank": 8,
+              "postId": "0bdacd9c-d6fc-44a5-9eee-8a02975c78ae",
+              "author": "無敵税",
+              "answer": "破片を投げ飛ばしたら空中で椅子になった",
+              "blanks": [
+                null,
+                null,
+                null
+              ],
+              "totalScore": 72,
+              "voteRate": 0.67,
+              "voteBreakdown": {
+                "2": 20,
+                "3": 8,
+                "4": 2
+              },
+              "isSelf": false,
+              "passed": false,
+              "selfVote": 0
+            },
+            {
+              "position": 9,
+              "rank": 9,
+              "postId": "d67f90b6-6b79-4191-937c-d47f217d1b92",
+              "author": "ふかし",
+              "answer": "窓の外を指さして「虹です」と言った",
+              "blanks": [
+                null,
+                null,
+                null
+              ],
+              "totalScore": 39,
+              "voteRate": 0.36,
+              "voteBreakdown": {
+                "2": 12,
+                "3": 5
+              },
+              "isSelf": false,
+              "passed": false,
+              "selfVote": 0
+            }
+          ]
+        }
+      ]
     }
   ],
   "selfVotes": {
     "username": "昼崎",
-    "checkedAt": "2026-11-30T13:08:05.296531+00:00",
-    "checkedAnswers": 498,
+    "checkedAt": "2026-12-14T13:50:02.778558+00:00",
+    "checkedAnswers": 516,
     "source": "public-post-voters",
     "complete": true
   }

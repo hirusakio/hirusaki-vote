@@ -40,7 +40,8 @@ def main():
         mid=match['id']
         source='https://oogiri-mi.com/hangiri7/match/'+mid
         view=nuxt(source)['match-view:hangiri7:'+mid]['data']
-        number=int(re.fullmatch(r'(\d+)回戦',match['match_name'])[1])
+        stage=re.fullmatch(r'(\d+)回戦',match['match_name'])
+        number=int(stage[1]) if stage else {'準決勝':5,'決勝':6}[match['match_name']]
         groups=[]
         for t in sorted(view['themes'],key=lambda x:x['display_order']):
             assert t['theme_status']=='results_announced'
