@@ -24,13 +24,13 @@
 <span class="filter-label">お題</span><div class="toggle-row"><button class="toggle active" data-type="text">文章</button><button class="toggle active" data-type="picture">画像</button><button class="toggle active" data-type="blank">穴埋め</button></div>
 <span class="filter-label">投票点</span><div class="toggle-row"><button class="toggle active" data-point="4">4点</button><button class="toggle active" data-point="3">3点</button><button class="toggle active" data-point="2">2点</button></div>
 </div>
-<div class="stats"><div><span>グループ</span><strong id="group-count">—</strong></div><div><span>回答数</span><strong id="answer-count">—</strong></div><div><span>通過回答</span><strong id="pass-count">—</strong></div><div><span>自分の回答</span><strong id="self-count">—</strong></div></div>
+<div class="stats"><div><span>グループ</span><strong id="group-count">—</strong></div><div><span>回答数</span><strong id="answer-count">—</strong></div><div><span id="pass-label">通過回答</span><strong id="pass-count">—</strong></div><div><span>自分の回答</span><strong id="self-count">—</strong></div></div>
 <p class="meta" aria-live="polite">上位25％への投票 <strong id="top25">—</strong>　上位50％への投票 <strong id="top50">—</strong></p>
 </section>
 <div class="main">
 <section class="card heat-card">
 <div class="heat-head"><h2>結果</h2><span id="visible-label"></span></div>
-<div class="legend"><span><i class="p4"></i>4点</span><span><i class="p3"></i>3点</span><span><i class="p2"></i>2点</span><span><i class="self"></i>自分の回答</span><span><i class="pass"></i>通過</span><span><i class="out"></i>敗退</span><span><i class="void"></i>順位なし</span></div>
+<div class="legend"><span><i class="p4"></i>4点</span><span><i class="p3"></i>3点</span><span><i class="p2"></i>2点</span><span><i class="self"></i>自分の回答</span><span><i class="pass"></i>通過／優勝</span><span><i class="out"></i>敗退／順位確定</span><span><i class="void"></i>順位なし</span></div>
 <p class="help">グループ名を押すとお題全体、マスを押すとその回答を表示します。スマホでは左右に動かせます。</p>
 <div class="scroll"><div id="heat" class="heat"></div></div>
 <p class="note">順位は元サイトの順位。同率の場合も掲載順ごとに別セルで表示します。昼崎の投票先は各回答の公開投票者一覧から確認しています。投票ボーナスは投票先に含めません。点の絞り込みでは、選んでいない点の回答を薄く表示します。</p>
@@ -72,6 +72,7 @@ function bind(){
  document.querySelectorAll("[data-type]").forEach(b=>b.onclick=()=>{toggle(selectedTypes,b.dataset.type,["text","picture","blank"]);document.querySelectorAll("[data-type]").forEach(x=>x.classList.toggle("active",selectedTypes.has(x.dataset.type)));selected=null;render()});
  document.querySelectorAll("[data-point]").forEach(b=>b.onclick=()=>{toggle(selectedPoints,+b.dataset.point,[4,3,2]);document.querySelectorAll("[data-point]").forEach(x=>x.classList.toggle("active",selectedPoints.has(+x.dataset.point)));render()});
 }
+function qualifies(g,a){return g.roundName==="決勝"?a.rank===1:a.passed}
 function renderStats(list){
  const votes=list.flatMap(g=>g.answers.filter(a=>selectedPoints.has(a.selfVote))
   .map(a=>a.rank/g.submissions));
@@ -81,7 +82,8 @@ function renderStats(list){
  }
  $("group-count").textContent=list.length;
  $("answer-count").textContent=list.reduce((s,g)=>s+g.submissions,0);
- $("pass-count").textContent=list.reduce((s,g)=>s+g.answers.filter(a=>a.passed).length,0);
+ $("pass-label").textContent=list.length&&list.every(g=>g.roundName==="決勝")?"優勝回答":"通過・優勝回答";
+ $("pass-count").textContent=list.reduce((s,g)=>s+g.answers.filter(a=>qualifies(g,a)).length,0);
  $("self-count").textContent=list.reduce((s,g)=>s+g.answers.filter(a=>a.isSelf).length,0);
  $("visible-label").textContent=list.length+"グループ";
 }
@@ -94,11 +96,11 @@ function renderHeat(list){
  for(let p=1;p<=max;p++)h+=`<div class="cell head">${p===1||p%5===0?p:""}</div>`;
  for(const g of list){
   const groupKey=g.round+"-"+g.id;
-  h+=`<button class="cell label ${selected?.groupKey===groupKey&&!selected.position?"selected":""}" data-group="${esc(groupKey)}" title="${esc(g.roundName+" "+g.group)}">${g.roundName==="準決勝"?"準決":g.roundName==="決勝"?"決勝":g.round}-${esc(g.group.replace("グループ",""))}</button>`;
+  h+=`<button class="cell label ${selected?.groupKey===groupKey&&!selected.position?"selected":""}" data-group="${esc(groupKey)}" title="${esc(g.roundName+" "+g.group)}">${g.roundName==="決勝"?"決勝":(g.roundName==="準決勝"?"準決":g.round)+"-"+esc(g.group.replace("グループ",""))}</button>`;
   for(let p=1;p<=max;p++){
    const a=g.answers[p-1];
    if(!a){h+='<div class="cell void"></div>';continue}
-   const cls=a.isSelf?"self":a.selfVote?"p"+a.selfVote:a.passed?"pass":"out";
+   const cls=a.isSelf?"self":a.selfVote?"p"+a.selfVote:qualifies(g,a)?"pass":"out";
    const dim=selectedPoints.size<3&&!a.isSelf&&!selectedPoints.has(a.selfVote)?" muted-cell":"";
    const label=`${g.roundName} ${g.group} ${p}番目 実順位${a.rank}位 ${a.author} ${a.totalScore}点 得票率${Number(a.voteRate).toFixed(2)}${a.selfVote?" 自分の投票 "+a.selfVote+"点":""}`;
    h+=`<button class="cell answer ${cls}${dim} ${selected?.groupKey===groupKey&&selected.position===p?"selected":""}" data-group="${esc(groupKey)}" data-pos="${p}" title="${esc(label)}" aria-label="${esc(label)}"></button>`;
@@ -114,25 +116,26 @@ function findSelected(){
  const g=allGroups().find(x=>x.round===+round&&x.id===id);
  return g?{g,a:selected.position?g.answers[selected.position-1]:null}:null;
 }
-function rankHTML(a){
- return `<div class="rank-line"><span class="rank">${a.position}位</span><span class="score">${a.totalScore}点｜${Number(a.voteRate).toFixed(2)}</span><span class="badge ${a.passed?"pass":"out"}">${a.passed?"通過":"敗退"}</span>${a.isSelf?'<span class="badge self">自分の回答</span>':""}${voteBadge(a)}</div>${a.rank!==a.position?`<div class="actual">実順位 ${a.rank}位（同率）</div>`:""}`;
+function rankHTML(a,g){
+ const success=qualifies(g,a),status=g.roundName==="決勝"?(success?"優勝":"順位確定"):(success?"通過":"敗退");
+ return `<div class="rank-line"><span class="rank">${a.position}位</span><span class="score">${a.totalScore}点｜${Number(a.voteRate).toFixed(2)}</span><span class="badge ${success?"pass":"out"}">${status}</span>${a.isSelf?'<span class="badge self">自分の回答</span>':""}${voteBadge(a)}</div>${a.rank!==a.position?`<div class="actual">実順位 ${a.rank}位（同率）</div>`:""}`;
 }
 function voteBadge(a){return a.selfVote?`<span class="badge vote-badge p${a.selfVote}">自分の投票 ${a.selfVote}点</span>`:""}
 function renderDetail(){
  let x=findSelected();
  if(!x){const g=visible()[0];if(!g){$("detail").innerHTML='<div class="empty">該当するグループがありません。</div>';return}x={g,a:null}}
  const {g,a}=x;
- let h=`<div class="detail-top"><h2>${esc(g.roundName)} ${esc(g.group)}</h2></div><div class="meta">${g.submissions}回答 · ${g.voters}人投票 · 上位${g.advancementCount}位まで通過</div><div class="section-label">お題</div><div class="prompt">${promptHTML(g)}</div>`;
+ let h=`<div class="detail-top"><h2>${esc(g.roundName)} ${esc(g.group)}</h2></div><div class="meta">${g.submissions}回答 · ${g.voters}人投票 · ${g.roundName==="決勝"?"最終結果":`上位${g.advancementCount}位まで通過`}</div><div class="section-label">お題</div><div class="prompt">${promptHTML(g)}</div>`;
  if(a){
   const b=a.voteBreakdown||{};
-  h+=`<div class="section-label">回答</div>${rankHTML(a)}<div class="answer">${fillHTML(g,a)}</div><div class="author">回答者：${esc(a.author)} · 上位${(a.rank/g.submissions*100).toFixed(1)}％</div><div class="breakdown"><span class="point">4点 × ${b["4"]||0}</span><span class="point">3点 × ${b["3"]||0}</span><span class="point">2点 × ${b["2"]||0}</span></div>`;
+  h+=`<div class="section-label">回答</div>${rankHTML(a,g)}<div class="answer">${fillHTML(g,a)}</div><div class="author">回答者：${esc(a.author)} · 上位${(a.rank/g.submissions*100).toFixed(1)}％</div><div class="breakdown"><span class="point">4点 × ${b["4"]||0}</span><span class="point">3点 × ${b["3"]||0}</span><span class="point">2点 × ${b["2"]||0}</span></div>`;
   if(a.detailTotalScore!=null)h+=`<p class="note">元サイトの結果一覧は${a.totalScore}点、個別回答ページは${a.detailTotalScore}点と表示されています。順位・得点・内訳は結果一覧を基準にしています。</p>`;
  }else{
   const self=g.answers.find(a=>a.isSelf);
-  if(self)h+=`<div class="section-label">自分の回答</div>${rankHTML(self)}<div class="answer">${fillHTML(g,self)}</div>`;
+  if(self)h+=`<div class="section-label">自分の回答</div>${rankHTML(self,g)}<div class="answer">${fillHTML(g,self)}</div>`;
   const votes=g.answers.filter(a=>a.selfVote&&selectedPoints.has(a.selfVote));
   h+=`<div class="section-label">投票先</div><div class="group-list">${votes.length?votes.map(a=>`<button class="mini" data-mini="${a.position}"><div class="mini-top"><strong>${a.position}位</strong>${voteBadge(a)}<span class="score">${a.totalScore}点｜${Number(a.voteRate).toFixed(2)}</span></div><div class="author">回答者：${esc(a.author)}</div><div class="mini-answer">${fillHTML(g,a)}</div></button>`).join(""):'<div class="empty">該当する投票はありません。</div>'}</div>`;
-  h+=`<div class="section-label">通過回答</div><div class="group-list">${g.answers.filter(a=>a.passed).map(a=>`<button class="mini" data-mini="${a.position}"><div class="mini-top"><strong>${a.position}位</strong><span class="score">${a.totalScore}点｜${Number(a.voteRate).toFixed(2)}</span></div><div class="author">回答者：${esc(a.author)}</div><div class="mini-answer">${fillHTML(g,a)}</div></button>`).join("")}</div>`;
+  h+=`<div class="section-label">${g.roundName==="決勝"?"最終順位":"通過回答"}</div><div class="group-list">${g.answers.filter(a=>g.roundName==="決勝"||a.passed).map(a=>`<button class="mini" data-mini="${a.position}"><div class="mini-top"><strong>${a.position}位</strong><span class="score">${a.totalScore}点｜${Number(a.voteRate).toFixed(2)}</span></div><div class="author">回答者：${esc(a.author)}</div><div class="mini-answer">${fillHTML(g,a)}</div></button>`).join("")}</div>`;
  }
  h+=`<a class="source" href="${esc(g.source+(a?"/post/"+a.postId:""))}" target="_blank" rel="noopener">${a?"元の回答・投票者を見る":"元の結果を見る"} ↗</a>`;
  $("detail").innerHTML=h;

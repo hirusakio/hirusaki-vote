@@ -1,6 +1,6 @@
 {
   "event": "hangiri7",
-  "generatedAt": "2026-12-14T13:50:02.778558+00:00",
+  "generatedAt": "2026-12-28T13:55:27.044862+00:00",
   "rounds": [
     {
       "round": 1,
@@ -11778,12 +11778,212 @@
           ]
         }
       ]
+    },
+    {
+      "round": 6,
+      "matchId": "48e57243-a5c0-4d3f-99bd-f4ed15475cde",
+      "name": "決勝",
+      "adminMessage": "決勝もフリップ形式です。途中経過は非表示でいきます。",
+      "source": "https://oogiri-mi.com/hangiri7/match/48e57243-a5c0-4d3f-99bd-f4ed15475cde",
+      "groups": [
+        {
+          "id": "c3c14421-a2c0-4965-859a-18c3f2c46bf3",
+          "group": "決勝戦",
+          "displayOrder": 1,
+          "prompt": "免許返納した人だけを集めて開催されたパーティーの様子",
+          "promptType": "text",
+          "imageUrl": "",
+          "provider": "",
+          "submissions": 8,
+          "voters": 117,
+          "advancementCount": 0,
+          "source": "https://oogiri-mi.com/hangiri7/theme/c3c14421-a2c0-4965-859a-18c3f2c46bf3",
+          "answers": [
+            {
+              "position": 1,
+              "rank": 1,
+              "postId": "8901361e-23e1-46dd-87d1-90c98059367c",
+              "author": "だだり",
+              "answer": "娘の車に傘を置きっぱなしにしていると自慢された",
+              "blanks": [
+                null,
+                null,
+                null
+              ],
+              "totalScore": 239,
+              "voteRate": 2.04,
+              "voteBreakdown": {
+                "2": 39,
+                "3": 35,
+                "4": 14
+              },
+              "isSelf": false,
+              "passed": false,
+              "selfVote": 0
+            },
+            {
+              "position": 2,
+              "rank": 2,
+              "postId": "8cdd35a7-ee71-4bea-ad62-63f9739c5476",
+              "author": "じゃん",
+              "answer": "入口でもらった紙袋をお尻の下に敷いてる",
+              "blanks": [
+                null,
+                null,
+                null
+              ],
+              "totalScore": 160,
+              "voteRate": 1.37,
+              "voteBreakdown": {
+                "2": 47,
+                "3": 18,
+                "4": 3
+              },
+              "isSelf": false,
+              "passed": false,
+              "selfVote": 0
+            },
+            {
+              "position": 3,
+              "rank": 3,
+              "postId": "0e5e8c57-3fc2-4a3b-9d36-1ab48e4538e8",
+              "author": "煮込みVUITTON",
+              "answer": "気付いたら楽器にも出さない値段でサンダルを買ってた",
+              "blanks": [
+                null,
+                null,
+                null
+              ],
+              "totalScore": 153,
+              "voteRate": 1.31,
+              "voteBreakdown": {
+                "2": 34,
+                "3": 19,
+                "4": 7
+              },
+              "isSelf": false,
+              "passed": false,
+              "selfVote": 2
+            },
+            {
+              "position": 4,
+              "rank": 4,
+              "postId": "89a121f7-93bd-4b28-a008-b7d94841307b",
+              "author": "サカキ",
+              "answer": "先に椅子だけ通そうとして景品の鉢植えを倒した",
+              "blanks": [
+                null,
+                null,
+                null
+              ],
+              "totalScore": 139,
+              "voteRate": 1.19,
+              "voteBreakdown": {
+                "2": 30,
+                "3": 21,
+                "4": 4
+              },
+              "isSelf": false,
+              "passed": false,
+              "selfVote": 0
+            },
+            {
+              "position": 5,
+              "rank": 5,
+              "postId": "66ce6da6-be62-44e2-b647-3356d1d235b5",
+              "author": "シャンプー剤",
+              "answer": "落ちた紙皿を何かに例えたくて全体の会話が止まる",
+              "blanks": [
+                null,
+                null,
+                null
+              ],
+              "totalScore": 120,
+              "voteRate": 1.03,
+              "voteBreakdown": {
+                "2": 26,
+                "3": 20,
+                "4": 2
+              },
+              "isSelf": false,
+              "passed": false,
+              "selfVote": 0
+            },
+            {
+              "position": 6,
+              "rank": 6,
+              "postId": "83a933ac-ab12-4c19-9833-a0089e7cb4c3",
+              "author": "ピンクマン",
+              "answer": "この人カラーコーン動かしましたと運営の人を呼ばれた",
+              "blanks": [
+                null,
+                null,
+                null
+              ],
+              "totalScore": 114,
+              "voteRate": 0.97,
+              "voteBreakdown": {
+                "2": 36,
+                "3": 10,
+                "4": 3
+              },
+              "isSelf": false,
+              "passed": false,
+              "selfVote": 2
+            },
+            {
+              "position": 7,
+              "rank": 7,
+              "postId": "36fd0479-8f3f-485f-bcb2-231c43be88e8",
+              "author": "bmo",
+              "answer": "みんなでひまわりの形を思い出す時間があった",
+              "blanks": [
+                null,
+                null,
+                null
+              ],
+              "totalScore": 90,
+              "voteRate": 0.77,
+              "voteBreakdown": {
+                "2": 32,
+                "3": 6,
+                "4": 2
+              },
+              "isSelf": false,
+              "passed": false,
+              "selfVote": 0
+            },
+            {
+              "position": 8,
+              "rank": 7,
+              "postId": "407eeb21-5112-4195-b7d1-e59b58faacaa",
+              "author": "優死 とれま",
+              "answer": "耳に触ると寝てしまう自分達を妖怪で例えてる",
+              "blanks": [
+                null,
+                null,
+                null
+              ],
+              "totalScore": 90,
+              "voteRate": 0.77,
+              "voteBreakdown": {
+                "2": 24,
+                "3": 10,
+                "4": 3
+              },
+              "isSelf": false,
+              "passed": false,
+              "selfVote": 3
+            }
+          ]
+        }
+      ]
     }
   ],
   "selfVotes": {
     "username": "昼崎",
-    "checkedAt": "2026-12-14T13:50:02.778558+00:00",
-    "checkedAnswers": 516,
+    "checkedAt": "2026-12-28T13:55:27.044862+00:00",
+    "checkedAnswers": 524,
     "source": "public-post-voters",
     "complete": true
   }
